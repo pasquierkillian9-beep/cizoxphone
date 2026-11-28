@@ -320,6 +320,15 @@ footer{max-width:1000px;margin:64px auto 0;padding:0 16px calc(96px + env(safe-a
 .avall svg{width:22px;height:22px;padding:3px;background:#fff;border-radius:50%}
 @media(hover:hover){.avall:hover{border-color:#f0b6ff}}
 
+/* Vidéo de présentation */
+.vsl{margin-top:40px;text-align:center}
+.vsl small{display:block;color:var(--acc2);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:12px;margin-bottom:12px}
+.vsl-v{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 0 40px rgba(200,80,255,.35);background:#0a0420;aspect-ratio:16/9}
+.vsl-v video{display:block;width:100%;height:100%;object-fit:cover}
+.vsl .vsl-play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border:0;border-radius:50%;background:linear-gradient(140deg,#7b2fff,#ff6bd6)!important;box-shadow:0 0 30px rgba(200,80,255,.7);cursor:pointer;display:grid;place-items:center;padding:0}
+.vsl .vsl-play svg{width:38px;height:38px;fill:#fff;margin-left:5px}
+.vsl .vsl-v.on .vsl-play{display:none}
+
 /* Qui suis-je */
 .moi{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;margin-top:40px;padding:20px;border:1px solid var(--line);border-radius:22px;background:radial-gradient(circle at 0 0,rgba(224,75,255,.25),transparent 55%),linear-gradient(160deg,rgba(26,10,77,.65),rgba(10,4,32,.7))}
 .moi-ph{width:84px;height:84px;border-radius:50%;padding:3px;background:linear-gradient(140deg,#7b2fff,#ff6bd6);box-shadow:0 0 26px rgba(200,80,255,.5)}
@@ -739,7 +748,7 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
 <section id="accs" hidden></section>
 <section class="seo">
 <section class="aa" id="aa"><h2>Avant / Après</h2><p class="note">Quelques réparations faites à l'atelier.</p><div class="aal"><figure class="aav"><video muted loop playsinline preload="none" poster="aa-ecran-17pro.jpg" data-src="aa-ecran-17pro.mp4"></video><figcaption>iPhone 17 Pro · Écran</figcaption></figure><figure class="aav"><video muted loop playsinline preload="none" poster="aa-dos-16pro.jpg" data-src="aa-dos-16pro.mp4"></video><figcaption>iPhone 16 Pro · Vitre arrière</figcaption></figure><figure class="aav"><video muted loop playsinline preload="none" poster="aa-chassis-13.jpg" data-src="aa-chassis-13.mp4"></video><figcaption>iPhone 13 · Châssis complet</figcaption></figure><figure class="aav"><video muted loop playsinline preload="none" poster="aa-chassis-14pro.jpg" data-src="aa-chassis-14pro.mp4"></video><figcaption>iPhone 14 Pro · Châssis + batterie</figcaption></figure></div><a class="aamore" href="https://www.tiktok.com/@cizoxphone" target="_blank" rel="noopener">Voir plus de réparations sur TikTok →</a></section>
-<div class="moi rvl"><div class="moi-ph" id="moiph"><span>K</span></div><div><small>Qui suis-je ?</small><h2>Moi c'est Killian</h2><p>C'est moi qui répare votre téléphone chez CizoxPhone, à Verrières-en-Anjou, près d'Angers. Vous venez, vous attendez sur place et vous repartez avec votre téléphone réparé. Je vous annonce le prix avant de commencer, et l'écran est garanti 1 an et la batterie 3 mois. Déjà <b>plus de 100 réparations</b> et <b>une trentaine de téléphones vendus</b>.</p></div></div>
+<div class="vsl rvl"><small>CizoxPhone en 40 secondes</small><div class="vsl-v"><video id="vslv" playsinline preload="metadata" poster="vsl-cizoxphone.jpg"><source src="vsl-cizoxphone.mp4" type="video/mp4"></video><button class="vsl-play" id="vslp" aria-label="Lancer la vidéo"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></div></div>
 
 <div class="intro rvl" style="margin-top:40px">
 <h2>Réparation de téléphone à Verrières-en-Anjou (49)</h2>
@@ -2368,8 +2377,11 @@ horaire(); setInterval(horaire,60000);
   requestAnimationFrame(step);
 })();
 
+/* Vidéo de présentation */
+(function(){const v=$("#vslv"),p=$("#vslp");if(!v)return;const w=v.parentNode;p.onclick=()=>{v.controls=true;v.play()};v.addEventListener("play",()=>w.classList.add("on"));v.addEventListener("pause",()=>{if(!v.ended)return;w.classList.remove("on")});})();
+
 /* Photo « Qui suis-je » */
-if(PHOTO_MOI) $("#moiph").innerHTML=`<img src="${esc(PHOTO_MOI)}" alt="Killian, réparateur CizoxPhone" loading="lazy">`;
+if(PHOTO_MOI&&$("#moiph")) $("#moiph").innerHTML=`<img src="${esc(PHOTO_MOI)}" alt="Killian, réparateur CizoxPhone" loading="lazy">`;
 
 /* Liens directs : ?devis=iphone|samsung|autre  ou  ?onglet=acheter|vendre */
 (function(){const q=new URLSearchParams(location.search),d=(q.get("devis")||"").toLowerCase(),o=(q.get("onglet")||"").toLowerCase();

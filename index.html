@@ -372,6 +372,26 @@ footer{max-width:1000px;margin:64px auto 0;padding:0 16px calc(96px + env(safe-a
 .bfc span{display:flex;flex-direction:column;align-items:center;min-width:64px;padding:8px 6px;border-radius:12px;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.12)}
 .bfc b{font:800 26px 'Sora',sans-serif;color:#fff}.bfc small{font-size:11px;color:#c9a8ff;text-transform:uppercase;letter-spacing:.04em}
 .bfe{color:#c9a8ff;font-size:12.5px}
+.xhome{position:relative;overflow:hidden;margin:22px 0 4px;padding:22px 16px 18px;border-radius:20px;text-align:center;background:radial-gradient(circle at 15% 0,rgba(255,77,109,.35),transparent 55%),radial-gradient(circle at 90% 100%,rgba(40,180,100,.3),transparent 55%),linear-gradient(150deg,#2a0a3d,#140628)!important;border:1.5px solid #ffd36b;box-shadow:0 0 28px rgba(255,211,107,.3)}
+.xhome .xd{font-size:24px;letter-spacing:6px}
+.xhome h2{margin:6px 0 6px;font:800 clamp(24px,7vw,34px)/1.1 'Sora',system-ui,sans-serif;color:#fff;text-shadow:0 0 16px #ff4d6d}
+.xhome p{margin:0 auto;max-width:34ch;font-size:16.5px;line-height:1.45;color:#ffeccc}.xhome p b{color:#ffd36b}
+.xhome small{display:block;margin-top:8px;color:#f3dcc0;font-size:13px}
+.xhome .xcta{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:14px 22px;border:0;border-radius:14px;cursor:pointer;font:800 16px 'Sora',system-ui,sans-serif;color:#2a0a00!important;background:linear-gradient(120deg,#ffd36b,#ff9f43)!important;box-shadow:0 0 22px rgba(255,190,80,.55)}
+@media(max-width:560px){.xhome .xcta{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:no-preference){.xhome .xcta{animation:xpulse 1.8s ease-in-out infinite}@keyframes xpulse{50%{transform:scale(1.04)}}}
+#neige{position:fixed;inset:0;pointer-events:none;z-index:35;overflow:hidden}
+#neige i{position:absolute;top:-24px;color:#fff;font-style:normal;text-shadow:0 0 6px rgba(255,255,255,.8);animation:tombe linear infinite}
+@keyframes tombe{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(18px,52vh) rotate(180deg)}100%{transform:translate(-6px,105vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#neige{display:none}}
+.xmas{position:relative;overflow:hidden;text-align:center;margin:0 auto 18px;padding:18px 12px 14px;border-radius:18px;background:radial-gradient(circle at 50% 0,rgba(255,80,80,.28),transparent 60%),linear-gradient(135deg,#0d2a1a,#1a0633 55%,#4a0a2a)!important;border:1.5px solid #ffd36b;box-shadow:0 0 24px rgba(255,211,107,.35)}
+.xmas .xd{font-size:26px;letter-spacing:6px;line-height:1}
+.xmas .xt{font:800 clamp(22px,6.5vw,32px)/1.15 'Sora',system-ui,sans-serif;color:#fff;margin:8px 0 4px;text-shadow:0 0 14px #ff4d6d}
+.xmas .xo{margin:8px 0 2px;font:700 16px/1.4 'Sora',system-ui,sans-serif;color:#ffe9a8}.xmas .xo small{display:block;margin-top:4px;font:400 12.5px system-ui,sans-serif;color:#f3dcc0}
+.xmas .bfc span{background:rgba(0,0,0,.35)}.xmas .xe{color:#f3dcc0;font-size:12.5px}
+.xmas i.sn,.xhome i.sn{position:absolute;top:-12px;color:#fff;opacity:.8;font-style:normal;pointer-events:none;animation:snow linear infinite}
+@keyframes snow{to{transform:translateY(260px) rotate(180deg)}}
+@media(prefers-reduced-motion:reduce){.xmas i.sn,.xhome i.sn{display:none}}
 .bfo2{opacity:.5;font-size:.7em;font-style:normal;margin-right:4px}.bfl .bft{display:inline-block;font:800 11px system-ui,sans-serif;padding:3px 8px;border-radius:99px;background:#ff6bd6;color:#1a0633;margin-right:4px;font-style:normal}.bfl{margin-top:8px;font-size:14px;color:#ff9be6;font-weight:700}.bfl small{display:block;font-weight:400;color:#c9a8ff;margin-top:3px}
 .bfo{margin:10px 0 2px;font:700 17px/1.35 'Sora',system-ui,sans-serif;color:#ff9be6}.bfo small{display:block;margin-top:4px;font:400 12px system-ui,sans-serif;color:#c9a8ff}
 .pr s{font-size:.72em;font-weight:600;color:#9a8bb5;margin-right:4px}.pr .bfp{font-style:normal;color:#ff6bd6;text-shadow:0 0 10px rgba(255,107,214,.5)}
@@ -733,6 +753,14 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
 
 </div>
 
+<section class="xhome" id="xhome">
+<i class="sn" style="left:6%;font-size:10px;animation:snow 6s linear infinite!important">❄</i><i class="sn" style="left:22%;font-size:14px;animation:snow 8s linear -2s infinite!important">❄</i><i class="sn" style="left:41%;font-size:9px;animation:snow 5s linear -1s infinite!important">❄</i><i class="sn" style="left:63%;font-size:13px;animation:snow 7s linear -3s infinite!important">❄</i><i class="sn" style="left:80%;font-size:11px;animation:snow 6.5s linear -4s infinite!important">❄</i><i class="sn" style="left:93%;font-size:15px;animation:snow 9s linear -2.5s infinite!important">❄</i>
+<div class="xd">🎄🎁🎅🎁🎄</div>
+<h2>Offre de Noël</h2>
+<p>Offrez un <b>nouveau téléphone</b> à vos proches… ou à vous-même 😉</p>
+<small>🎧 Écouteurs sans fil offerts pour tout achat d'un téléphone · jusqu'au 24 décembre</small>
+<button class="xcta" type="button" onclick="tab(2,true)">🎁 Découvrir nos téléphones</button>
+</section>
 <p class="tpick" id="tpick">Que souhaitez-vous faire ? 👇</p>
 <div class="tabs idle" role="tablist">
   <span class="ind" aria-hidden="true"></span>
@@ -831,57 +859,173 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
 <script type="application/json" id="catalogue">
 [
  {
-  "id": "iphone-14-128-go-violet",
-  "nom": "iPhone 14 128 Go Violet",
-  "prix": "320 €",
-  "grade": "pepite",
-  "statut": "",
-  "badges": [
-   "Batterie neuve 100 %",
-   "Vitre arrière neuve",
-   "Caméras neuves"
-  ],
-  "photos": [
-   "iphone-14-violet-1.webp",
-   "iphone-14-violet-2.webp",
-   "iphone-14-violet-3.webp"
-  ],
-  "desc": "Un iPhone 14 Violet en très bon état, avec une batterie neuve à 100 %, une vitre arrière neuve et des caméras neuves. Puce A15 Bionic, écran OLED 6,1\" et mode Action pour des vidéos stables.\n\n## L'état\n✨ Grade Pépite : très bon état. Vitre arrière neuve, sans aucune rayure. Deux légers chocs sur le châssis, visibles en photo, sans effet sur le fonctionnement.\n\n## Batterie\n🔋 Batterie neuve compatible, capacité maximale 100 %.\n\n## Pièces changées\n• Batterie neuve compatible\n• Vitre arrière neuve\n• Caméras arrière neuves\n\n## Testé et vérifié\n• Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 6,1\" Super Retina XDR OLED, protection Ceramic Shield\n• Puce A15 Bionic (5 cœurs GPU) · 5G · MagSafe\n• Double appareil photo 12 Mpx (grand-angle + ultra grand-angle), mode Action\n• Détection des accidents · Face ID\n• Port Lightning · 128 Go de stockage\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
- },
- {
-  "id": "iphone-12-pro-max-128-go-bleu-pacifique",
-  "nom": "iPhone 12 Pro Max 128 Go Bleu Pacifique",
-  "prix": "300 €",
+  "id": "iphone-16-plus-256-go-noir",
+  "nom": "iPhone 16 Plus 256 Go Noir",
+  "prix": "650 €",
   "grade": "diamant",
   "statut": "",
   "badges": [
-   "Écran et batterie neufs",
-   "Batterie 100 %",
-   "Boîte d'origine"
+   "100 % d'origine",
+   "Batterie 92 %",
+   "256 Go"
   ],
   "photos": [
-   "iphone-12-pro-bleu-1.webp",
-   "iphone-12-pro-bleu-2.webp",
-   "iphone-12-pro-bleu-3.webp"
+   "noel-iphone-16-plus-noir-1.webp",
+   "noel-iphone-16-plus-noir-2.webp",
+   "noel-iphone-16-plus-noir-3.webp",
+   "noel-iphone-16-plus-noir-4.webp"
   ],
-  "desc": "Un iPhone 12 Pro Max Bleu Pacifique comme neuf : grand écran 6,7\" neuf, batterie neuve d'origine Apple à 100 % et triple appareil photo pro. Un iPhone haut de gamme à petit prix, livré avec sa boîte.\n\n## L'état\n💎 Grade Diamant : comme neuf. Écran neuf, aucune rayure ni choc visible sur le contour et la face arrière.\n\n## Batterie\n🔋 Batterie neuve d'origine Apple, capacité maximale 100 %.\n\n## Pièces changées\n• Écran neuf Soft OLED (même rendu que l'écran d'origine)\n• Batterie neuve d'origine Apple\n\n## Testé et vérifié\n• Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 6,7\" Super Retina XDR OLED, protection Ceramic Shield\n• Puce A14 Bionic · 5G · MagSafe\n• Triple appareil photo 12 Mpx (grand-angle, ultra grand-angle, téléobjectif) + scanner LiDAR, stabilisation optique par déplacement du capteur\n• Face ID\n• Port Lightning · 128 Go de stockage\n\n## Dans la boîte\n• Boîte d'origine\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
+  "desc": "Le grand écran 6,7\" de l'iPhone 16 Plus, la puce A18 et le bouton Commande de l'appareil photo, avec 256 Go pour tout garder. Un iPhone récent, 100 % d'origine, livré avec sa boîte.\n\n## 🎄 Offre de Noël\n🎁 Jusqu'au 24 décembre : une paire d'écouteurs sans fil OFFERTE au choix (CizoxBuds Pro 2 ou CizoxBuds 4) + câble de charge offert.\n\n## L'état\n💎 Grade Diamant : état neuf, seulement quelques micro-rayures à peine visibles.\n\n## Batterie\n🔋 Batterie d'origine Apple, capacité maximale 92 % (état normal). Première utilisation en juillet 2025.\n\n## Pièces changées\nAucune : téléphone 100 % d'origine Apple.\n\n## Testé et vérifié\n• Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 6,7\" Super Retina XDR OLED avec Dynamic Island\n• Puce A18 · 5G · MagSafe\n• Appareil photo 48 Mpx Fusion + ultra grand-angle 12 Mpx\n• Bouton Action et Commande de l'appareil photo\n• Port USB-C · 256 Go de stockage\n\n## Dans la boîte\n• Boîte d'origine\n• Câble de charge\n• Écouteurs sans fil au choix (offre de Noël)\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
  },
  {
-  "id": "iphone-13-mini-128-go-minuit",
-  "nom": "iPhone 13 mini 128 Go Minuit",
-  "prix": "280 €",
-  "grade": "pepite",
+  "id": "iphone-15-128-go-bleu",
+  "nom": "iPhone 15 128 Go Bleu",
+  "prix": "470 €",
+  "grade": "diamant",
   "statut": "",
   "badges": [
-   "Batterie 100 %",
-   "128 Go",
+   "Écran neuf",
+   "Châssis neuf",
+   "Batterie neuve 100 %"
+  ],
+  "photos": [
+   "noel-iphone-15-bleu-1.webp",
+   "noel-iphone-15-bleu-2.webp",
+   "noel-iphone-15-bleu-3.webp",
+   "noel-iphone-15-bleu-4.webp"
+  ],
+  "desc": "Un iPhone 15 Bleu entièrement remis à neuf : écran, châssis et batterie neufs. Dynamic Island, appareil photo 48 Mpx et port USB-C.\n\n## 🎄 Offre de Noël\n🎁 Jusqu'au 24 décembre : une paire d'écouteurs sans fil OFFERTE au choix (CizoxBuds Pro 2 ou CizoxBuds 4) + câble de charge offert.\n\n## L'état\n💎 Grade Diamant : aspect neuf. Écran et châssis neufs, aucune rayure.\n\n## Batterie\n🔋 Batterie neuve, capacité 100 %.\nBatterie compatible (non Apple) : l'iPhone affiche « impossible de vérifier » dans les réglages. C'est normal et ça ne change rien au fonctionnement.\n\n## Pièces changées\n• Écran neuf\n• Châssis neuf\n• Batterie neuve compatible\n\n## Testé et vérifié\n• Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 6,1\" Super Retina XDR avec Dynamic Island\n• Puce A16 Bionic · 5G\n• Appareil photo principal 48 Mpx + ultra grand-angle 12 Mpx\n• Port USB-C · 128 Go de stockage\n\n## Dans la boîte\n• Boîte d'origine\n• Câble de charge\n• Écouteurs sans fil au choix (offre de Noël)\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
+ },
+ {
+  "id": "iphone-12-pro-max-128-go-bleu-pacifique-noel",
+  "nom": "iPhone 12 Pro Max 128 Go Bleu Pacifique",
+  "prix": "330 €",
+  "grade": "diamant",
+  "statut": "",
+  "badges": [
+   "Écran neuf",
+   "Batterie neuve d'origine",
+   "Triple caméra"
+  ],
+  "photos": [
+   "noel-iphone-12-pro-max-bleu-1.webp",
+   "noel-iphone-12-pro-max-bleu-2.webp",
+   "noel-iphone-12-pro-max-bleu-3.webp",
+   "noel-iphone-12-pro-max-bleu-4.webp"
+  ],
+  "desc": "Le grand écran 6,7\" et le triple appareil photo pro de l'iPhone 12 Pro Max, avec un écran neuf et une batterie neuve d'origine Apple. Livré avec sa boîte.\n\n## 🎄 Offre de Noël\n🎁 Jusqu'au 24 décembre : une paire d'écouteurs sans fil OFFERTE au choix (CizoxBuds Pro 2 ou CizoxBuds 4) + câble de charge offert.\n\n## L'état\n💎 Grade Diamant : très bon état. Quelques petits chocs sur le châssis, visibles en photo, sans effet sur le fonctionnement.\n\n## Batterie\n🔋 Batterie neuve d'origine Apple, capacité maximale 100 %.\n\n## Pièces changées\n• Écran neuf\n• Batterie neuve d'origine Apple\n\n## Testé et vérifié\n• Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 6,7\" Super Retina XDR OLED, protection Ceramic Shield\n• Puce A14 Bionic · 5G · MagSafe\n• Triple appareil photo 12 Mpx (grand-angle, ultra grand-angle, téléobjectif) + scanner LiDAR\n• Face ID\n• Port Lightning · 128 Go de stockage\n\n## Dans la boîte\n• Boîte d'origine\n• Câble de charge\n• Écouteurs sans fil au choix (offre de Noël)\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
+ },
+ {
+  "id": "iphone-14-128-go-mauve",
+  "nom": "iPhone 14 128 Go Mauve",
+  "prix": "330 €",
+  "grade": "diamant",
+  "statut": "",
+  "badges": [
+   "Batterie neuve 100 %",
+   "Boîte d'origine",
+   "Garantie 1 mois"
+  ],
+  "photos": [
+   "noel-iphone-14-mauve-1.webp",
+   "noel-iphone-14-mauve-2.webp",
+   "noel-iphone-14-mauve-3.webp",
+   "noel-iphone-14-mauve-4.webp"
+  ],
+  "desc": "Un iPhone 14 Mauve avec une batterie neuve à 100 %, livré avec sa boîte. Puce A15 Bionic, écran OLED 6,1\" et mode Action pour des vidéos stables.\n\n## 🎄 Offre de Noël\n🎁 Jusqu'au 24 décembre : une paire d'écouteurs sans fil OFFERTE au choix (CizoxBuds Pro 2 ou CizoxBuds 4) + câble de charge offert.\n\n## L'état\n💎 Grade Diamant : très bon état. Quelques petits chocs sur le châssis, visibles en photo, sans effet sur le fonctionnement.\n\n## Batterie\n🔋 Batterie neuve, capacité 100 %.\nBatterie compatible (non Apple) : l'iPhone affiche « impossible de vérifier » dans les réglages. C'est normal et ça ne change rien au fonctionnement.\n\n## Pièces changées\n• Batterie neuve compatible\n\n## Testé et vérifié\n• Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 6,1\" Super Retina XDR OLED, protection Ceramic Shield\n• Puce A15 Bionic · 5G · MagSafe\n• Double appareil photo 12 Mpx (grand-angle + ultra grand-angle), mode Action\n• Détection des accidents · Face ID\n• Port Lightning · 128 Go de stockage\n\n## Dans la boîte\n• Boîte d'origine\n• Câble de charge\n• Écouteurs sans fil au choix (offre de Noël)\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
+ },
+ {
+  "id": "iphone-14-128-go-mauve-2",
+  "nom": "iPhone 14 128 Go Mauve",
+  "prix": "330 €",
+  "grade": "diamant",
+  "statut": "",
+  "badges": [
+   "Batterie neuve 100 %",
+   "Débloqué",
+   "Garantie 1 mois"
+  ],
+  "photos": [
+   "noel-iphone-14-mauve-b-1.webp",
+   "noel-iphone-14-mauve-b-2.webp",
+   "noel-iphone-14-mauve-b-3.webp"
+  ],
+  "desc": "Un iPhone 14 Mauve avec une batterie neuve à 100 %. Puce A15 Bionic, écran OLED 6,1\" et mode Action pour des vidéos stables.\n\n## 🎄 Offre de Noël\n🎁 Jusqu'au 24 décembre : une paire d'écouteurs sans fil OFFERTE au choix (CizoxBuds Pro 2 ou CizoxBuds 4) + câble de charge offert.\n\n## L'état\n💎 Grade Diamant : très bon état. Quelques petits chocs sur le châssis, visibles en photo, sans effet sur le fonctionnement.\n\n## Batterie\n🔋 Batterie neuve, capacité 100 %.\nBatterie compatible (non Apple) : l'iPhone affiche « impossible de vérifier » dans les réglages. C'est normal et ça ne change rien au fonctionnement.\n\n## Pièces changées\n• Batterie neuve compatible\n\n## Testé et vérifié\n• Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 6,1\" Super Retina XDR OLED, protection Ceramic Shield\n• Puce A15 Bionic · 5G · MagSafe\n• Double appareil photo 12 Mpx (grand-angle + ultra grand-angle), mode Action\n• Détection des accidents · Face ID\n• Port Lightning · 128 Go de stockage\n\n## Dans la boîte\n• Câble de charge\n• Écouteurs sans fil au choix (offre de Noël)\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
+ },
+ {
+  "id": "iphone-13-mini-128-go-minuit-noel",
+  "nom": "iPhone 13 mini 128 Go Minuit",
+  "prix": "280 €",
+  "grade": "diamant",
+  "statut": "",
+  "badges": [
+   "Batterie neuve 100 %",
+   "Format compact",
    "Boîte d'origine"
   ],
   "photos": [
-   "iphone-13-mini-minuit-1.webp",
-   "iphone-13-mini-minuit-2.webp"
+   "noel-iphone-13-mini-noel-1.webp",
+   "noel-iphone-13-mini-noel-2.webp",
+   "noel-iphone-13-mini-noel-3.webp",
+   "noel-iphone-13-mini-noel-4.webp"
   ],
-  "desc": "Le plus compact des iPhone récents : un iPhone 13 mini Minuit qui tient dans une main, avec une batterie à 100 %. Puce A15 Bionic, écran OLED et double appareil photo, livré avec sa boîte.\n\n## L'état\n✨ Grade Pépite : très bon état. Un léger choc sur le châssis, visible en photo, sans effet sur le fonctionnement.\n\n## Batterie\n🔋 Batterie neuve compatible, capacité maximale 100 %.\n\n## Pièces changées\n• Batterie neuve compatible\n• Tout le reste est d'origine Apple\n\n## Testé et vérifié\n• Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 5,4\" Super Retina XDR OLED, protection Ceramic Shield\n• Puce A15 Bionic · 5G · MagSafe\n• Double appareil photo 12 Mpx (grand-angle + ultra grand-angle), mode Cinématique\n• Face ID\n• Port Lightning · 128 Go de stockage\n\n## Dans la boîte\n• Boîte d'origine\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
+  "desc": "Le plus compact des iPhone récents : un iPhone 13 mini Minuit qui tient dans une main, avec une batterie neuve à 100 %. Livré avec sa boîte.\n\n## 🎄 Offre de Noël\n🎁 Jusqu'au 24 décembre : une paire d'écouteurs sans fil OFFERTE au choix (CizoxBuds Pro 2 ou CizoxBuds 4) + câble de charge offert.\n\n## L'état\n💎 Grade Diamant : très bon état. Quelques petits chocs sur le châssis, visibles en photo, sans effet sur le fonctionnement.\n\n## Batterie\n🔋 Batterie neuve, capacité 100 %.\nBatterie compatible (non Apple) : l'iPhone affiche « impossible de vérifier » dans les réglages. C'est normal et ça ne change rien au fonctionnement.\n\n## Pièces changées\n• Batterie neuve compatible\n\n## Testé et vérifié\n• Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 5,4\" Super Retina XDR OLED, protection Ceramic Shield\n• Puce A15 Bionic · 5G · MagSafe\n• Double appareil photo 12 Mpx (grand-angle + ultra grand-angle), mode Cinématique\n• Face ID\n• Port Lightning · 128 Go de stockage\n\n## Dans la boîte\n• Boîte d'origine\n• Câble de charge\n• Écouteurs sans fil au choix (offre de Noël)\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
+ },
+ {
+  "id": "iphone-12-pro-128-go-argent-noel",
+  "nom": "iPhone 12 Pro 128 Go Argent",
+  "prix": "270 €",
+  "grade": "diamant",
+  "statut": "",
+  "badges": [
+   "Batterie neuve 100 %",
+   "Triple caméra",
+   "Garantie 1 mois"
+  ],
+  "photos": [
+   "noel-iphone-12-pro-argent-1.webp",
+   "noel-iphone-12-pro-argent-2.webp",
+   "noel-iphone-12-pro-argent-3.webp",
+   "noel-iphone-12-pro-argent-4.webp"
+  ],
+  "desc": "L'iPhone 12 Pro avec son triple appareil photo et son contour en acier inoxydable, avec une batterie neuve à 100 %. Le confort d'un Pro à petit prix.\n\n## 🎄 Offre de Noël\n🎁 Jusqu'au 24 décembre : une paire d'écouteurs sans fil OFFERTE au choix (CizoxBuds Pro 2 ou CizoxBuds 4) + câble de charge offert.\n\n## L'état\n💎 Grade Diamant : très bon état. Quelques petits chocs sur le châssis, visibles en photo, sans effet sur le fonctionnement.\n\n## Batterie\n🔋 Batterie neuve, capacité 100 %.\nBatterie compatible (non Apple) : l'iPhone affiche « impossible de vérifier » dans les réglages. C'est normal et ça ne change rien au fonctionnement.\n\n## Pièces changées\n• Batterie neuve compatible\n\n## Testé et vérifié\n• Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 6,1\" OLED Super Retina XDR, protection Ceramic Shield\n• Puce A14 Bionic · 5G · MagSafe\n• Triple appareil photo 12 Mpx (grand-angle, ultra grand-angle, téléobjectif) + scanner LiDAR\n• Port Lightning · 128 Go de stockage\n\n## Dans la boîte\n• Câble de charge\n• Écouteurs sans fil au choix (offre de Noël)\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
+ },
+ {
+  "id": "iphone-12-mini-128-go-noir-noel",
+  "nom": "iPhone 12 mini 128 Go Noir",
+  "prix": "240 €",
+  "grade": "diamant",
+  "statut": "",
+  "badges": [
+   "Batterie d'origine 97 %",
+   "Format compact",
+   "Boîte d'origine"
+  ],
+  "photos": [
+   "noel-iphone-12-mini-noel-1.webp",
+   "noel-iphone-12-mini-noel-2.webp",
+   "noel-iphone-12-mini-noel-3.webp",
+   "noel-iphone-12-mini-noel-4.webp"
+  ],
+  "desc": "Le plus compact des iPhone modernes : il tient dans une main et se glisse dans toutes les poches. Écran OLED, 5G, Face ID et 128 Go, avec sa batterie d'origine presque comme neuve.\n\n## 🎄 Offre de Noël\n🎁 Jusqu'au 24 décembre : une paire d'écouteurs sans fil OFFERTE au choix (CizoxBuds Pro 2 ou CizoxBuds 4) + câble de charge offert.\n\n## L'état\n💎 Grade Diamant : très bon état. Quelques petits chocs sur le châssis, visibles en photo, sans effet sur le fonctionnement.\n\n## Batterie\n🔋 Batterie d'origine Apple, capacité maximale 97 %.\n\n## Pièces changées\nAucune : batterie d'origine Apple.\n\n## Testé et vérifié\n• Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 5,4\" OLED Super Retina XDR, protection Ceramic Shield\n• Puce A14 Bionic · 5G · MagSafe\n• Double appareil photo 12 Mpx (grand-angle + ultra grand-angle), mode Nuit\n• Face ID\n• Port Lightning · 128 Go de stockage\n\n## Dans la boîte\n• Boîte d'origine\n• Câble de charge\n• Écouteurs sans fil au choix (offre de Noël)\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
+ },
+ {
+  "id": "iphone-11-64-go-blanc-noel",
+  "nom": "iPhone 11 64 Go Blanc",
+  "prix": "170 €",
+  "grade": "diamant",
+  "statut": "",
+  "badges": [
+   "Batterie neuve 100 %",
+   "Petit prix",
+   "Boîte d'origine"
+  ],
+  "photos": [
+   "noel-iphone-11-blanc-1.webp",
+   "noel-iphone-11-blanc-2.webp",
+   "noel-iphone-11-blanc-3.webp"
+  ],
+  "desc": "Un iPhone 11 Blanc à petit prix, avec une batterie neuve à 100 % et sa boîte. Idéal comme premier iPhone ou comme cadeau de Noël.\n\n## 🎄 Offre de Noël\n🎁 Jusqu'au 24 décembre : une paire d'écouteurs sans fil OFFERTE au choix (CizoxBuds Pro 2 ou CizoxBuds 4) + câble de charge offert.\n\n## L'état\n💎 Grade Diamant : très bon état. Quelques petits chocs sur le châssis, visibles en photo, sans effet sur le fonctionnement.\n\n## Batterie\n🔋 Batterie neuve, capacité 100 %.\nBatterie compatible (non Apple) : l'iPhone affiche « impossible de vérifier » dans les réglages. C'est normal et ça ne change rien au fonctionnement.\n\n## Pièces changées\n• Batterie neuve compatible\n\n## Testé et vérifié\n• Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 6,1\" Liquid Retina LCD\n• Puce A13 Bionic · 4G\n• Double appareil photo 12 Mpx (grand-angle + ultra grand-angle)\n• Face ID\n• Port Lightning · 64 Go de stockage\n\n## Dans la boîte\n• Boîte d'origine\n• Câble de charge\n• Écouteurs sans fil au choix (offre de Noël)\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
  },
  {
   "id": "iphone-13-128-go-lumiere-stellaire-2",
@@ -937,42 +1081,6 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
    "iphone-14-pro-violet-3.webp"
   ],
   "desc": "Le haut de gamme Apple dans sa couleur la plus recherchée, le Violet intense. Écran ProMotion 120 Hz, Dynamic Island, appareil photo 48 Mpx et 256 Go pour tout garder : un iPhone 14 Pro comme neuf, prêt pour des années.\n\n## L'état\n💎 Grade Diamant : comme neuf. Le châssis a été remplacé par un neuf : aucune rayure, aucun choc sur le contour ni sur la face arrière.\n\n## Batterie\n🔋 Batterie neuve, capacité 100 %.\nBatterie compatible, identique à celle d'origine. Un message « pièce inconnue » peut s'afficher dans les réglages, sans aucun effet sur le fonctionnement.\n\n## Pièces changées\n• Châssis neuf\n• Batterie neuve\n• Tout le reste est d'origine Apple\n\n## Testé et vérifié\n• Testé et vérifié avant la vente\n• Débloqué tout opérateur, iCloud libre\n\n## Caractéristiques\n• Écran 6,1\" Super Retina XDR ProMotion jusqu'à 120 Hz, toujours activé\n• Dynamic Island\n• Puce A16 Bionic · 5G\n• Triple appareil photo : principal 48 Mpx, ultra grand-angle et téléobjectif 3x + scanner LiDAR\n• Détection des accidents et SOS d'urgence par satellite\n• Port Lightning · 256 Go de stockage\n\n## Dans la boîte\n• Boîte d'origine\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
- },
- {
-  "id": "iphone-12-mini-128-go-noir",
-  "nom": "iPhone 12 mini 128 Go Noir",
-  "prix": "219 €",
-  "grade": "diamant",
-  "statut": "",
-  "badges": [
-   "100 % d'origine",
-   "Batterie 97 %",
-   "128 Go"
-  ],
-  "photos": [
-   "iphone-12-mini-noir-1.webp",
-   "iphone-12-mini-noir-2.webp",
-   "iphone-12-mini-noir-3.webp"
-  ],
-  "desc": "Le plus compact des iPhone modernes : il tient dans une main et se glisse dans toutes les poches, sans rien sacrifier. Écran OLED, 5G, Face ID et 128 Go. Entièrement d'origine, avec une batterie presque comme neuve.\n\n## L'état\n💎 Grade Diamant : comme neuf. Écran, châssis et face arrière sans défaut visible.\n\n## Batterie\n🔋 Batterie d'origine Apple, capacité maximale 97 %.\n\n## Pièces changées\nAucune : téléphone 100 % d'origine Apple.\n\n## Testé et vérifié\n• Testé et vérifié avant la vente\n• Débloqué tout opérateur, iCloud libre\n\n## Caractéristiques\n• Écran 5,4\" OLED Super Retina XDR, protection Ceramic Shield\n• Puce A14 Bionic · 5G · MagSafe\n• Double appareil photo 12 Mpx (grand-angle + ultra grand-angle), mode Nuit\n• Face ID\n• Port Lightning · 128 Go de stockage\n\n## Dans la boîte\n• Boîte d'origine\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
- },
- {
-  "id": "iphone-12-pro-128-go-argent",
-  "nom": "iPhone 12 Pro 128 Go Argent",
-  "prix": "259 €",
-  "grade": "diamant",
-  "statut": "",
-  "badges": [
-   "Écran et châssis neufs",
-   "Batterie neuve 100 %",
-   "Garantie 1 mois"
-  ],
-  "photos": [
-   "photo-vente-04.webp",
-   "photo-vente-05.webp",
-   "photo-vente-06.webp"
-  ],
-  "desc": "L'iPhone 12 Pro avec son triple appareil photo et son contour en acier inoxydable, remis à neuf : écran, châssis et batterie neufs. Le confort d'un Pro à un petit prix.\n\n## L'état\n💎 Grade Diamant : comme neuf. Écran et châssis remplacés par des pièces neuves : aucune rayure, aucun choc.\n\n## Batterie\n🔋 Batterie neuve, capacité 100 %.\nBatterie compatible : l'iPhone affiche « impossible de vérifier » dans les réglages. C'est normal et ça ne change rien au fonctionnement.\n\n## Pièces changées\n• Écran neuf\n• Châssis neuf\n• Batterie neuve\n\n## Testé et vérifié\n• Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 6,1\" OLED Super Retina XDR, protection Ceramic Shield\n• Puce A14 Bionic · 5G · MagSafe\n• Triple appareil photo 12 Mpx (grand-angle, ultra grand-angle, téléobjectif) + scanner LiDAR\n• Port Lightning · 128 Go de stockage\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
  },
  {
   "id": "iphone-12-64-go-violet",
@@ -1044,25 +1152,6 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
    "photo-vente-20.webp"
   ],
   "desc": "iPhone 13 Pro Max – 128 Go – Vert Alpin\n\n• D'origine, sauf la caméra arrière, qui est neuve\n• Batterie à 84 %\n• Écran OLED 120 Hz, Face ID fonctionnel\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n• Garantie 1 mois CizoxPhone\n\nRemise en main propre à Verrières-en-Anjou / Pellouailles-les-Vignes, ou envoi suivi partout en France."
- },
- {
-  "id": "iphone-15-128-go-noir",
-  "nom": "iPhone 15 128 Go Noir",
-  "prix": "449 €",
-  "grade": "excellent",
-  "statut": "",
-  "badges": [
-   "Écran neuf",
-   "Batterie 86 %",
-   "Garantie 1 mois"
-  ],
-  "photos": [
-   "photo-vente-21.webp",
-   "photo-vente-22.webp",
-   "photo-vente-23.webp",
-   "photo-vente-24.webp"
-  ],
-  "desc": "L'iPhone 15 avec Dynamic Island, appareil photo 48 Mpx et port USB-C : le même câble que votre ordinateur et vos écouteurs. Écran neuf, et tout le reste d'origine Apple.\n\n## L'état\n👍 Grade Excellent : écran neuf, face arrière en très bon état. Traces d'usure sur le contour (tranche du bas et haut du téléphone), visibles en photo.\n\n## Batterie\n🔋 Batterie d'origine Apple, capacité maximale 86 %.\n\n## Pièces changées\n• Écran neuf Soft OLED (pièce compatible, non d'origine)\n• Tout le reste est 100 % d'origine Apple\n\n## Testé et vérifié\n• Dynamic Island, Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 6,1\" Super Retina XDR avec Dynamic Island\n• Puce A16 Bionic · 5G\n• Appareil photo principal 48 Mpx + ultra grand-angle 12 Mpx\n• Port USB-C · 128 Go de stockage\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
  },
  {
   "id": "iphone-13-128-go-lumiere-stellaire",
@@ -1351,6 +1440,17 @@ const BF_HTML=(o)=>bfOn()?`<div class="bfb"><div class="bft2">OFFRE BLACK FRIDAY
 const BF_OFFRE_REPAR="-10 € sur toutes les réparations<br>+ protection hydrogel offerte<small>Non cumulable avec la remise 2 réparations</small>";
 function bfTick(){const ds=document.querySelectorAll(".bfd");if(!ds.length)return;let r=Math.max(0,BF_FIN-Date.now());if(!r){document.querySelectorAll(".bfb").forEach(b=>b.remove());return}r=Math.floor(r/60000);const f=n=>String(n).padStart(2,"0");document.querySelectorAll(".bfb").forEach(b=>{b.querySelector(".bfd").textContent=f(Math.floor(r/1440));b.querySelector(".bfh").textContent=f(Math.floor(r%1440/60));b.querySelector(".bfm").textContent=f(r%60)})}
 setInterval(bfTick,1000);
+const XMAS_FIN=new Date("2026-12-24T23:59:59+01:00").getTime();
+const xmasOn=()=>Date.now()<XMAS_FIN;
+const XMAS_HTML=()=>xmasOn()?`<div class="xmas">${Array.from({length:14},(_,i)=>`<i class="sn" style="left:${(i*7.3+3)%100}%;font-size:${8+i%3*3}px;animation:snow ${5+i%5}s linear -${i*0.7}s infinite!important">❄</i>`).join("")}<div class="xd">🎄🎁🎄🎁🎄</div><div class="xt">OFFRE DE NOËL</div><div class="xo">🎧 Une paire d'écouteurs sans fil OFFERTE pour tout achat d'un téléphone<small>Au choix : CizoxBuds Pro 2 ou CizoxBuds 4 · câble de charge offert · indiquez votre choix sur WhatsApp après votre commande</small></div><div class="bfc"><span><b class="xd2">--</b><small>jours</small></span><span><b class="xh">--</b><small>heures</small></span><span><b class="xm">--</b><small>minutes</small></span></div><small class="xe">🎅 Jusqu'au 24 décembre à 23h59</small><div class="xd" style="margin-top:8px">🎁🎄🎁🎄🎁</div></div>`:"";
+function xmasTick(){const b=document.querySelectorAll(".xmas");if(!b.length)return;let r=Math.max(0,XMAS_FIN-Date.now());if(!r){b.forEach(x=>x.remove());return}r=Math.floor(r/60000);const f=n=>String(n).padStart(2,"0");b.forEach(x=>{x.querySelector(".xd2").textContent=f(Math.floor(r/1440));x.querySelector(".xh").textContent=f(Math.floor(r%1440/60));x.querySelector(".xm").textContent=f(r%60)})}
+setInterval(xmasTick,1000);
+document.addEventListener("DOMContentLoaded",()=>{(function(){if(!xmasOn()){const h=document.getElementById("xhome");if(h)h.remove()}
+if(Date.now()>new Date("2026-12-26T23:59:59+01:00").getTime())return;
+const n=document.createElement("div");n.id="neige";n.setAttribute("aria-hidden","true");let s="";
+for(let i=0;i<28;i++){s+=`<i style="left:${Math.random()*100}%;font-size:${8+Math.random()*12}px;opacity:${.45+Math.random()*.5};animation:tombe ${(7+Math.random()*9).toFixed(1)}s linear -${(Math.random()*16).toFixed(1)}s infinite!important">${i%3?"❄":"•"}</i>`}
+n.innerHTML=s;document.body.appendChild(n)})();
+});
 // ACHAT : lbc:"lien de l'annonce Leboncoin" (colle le lien entre les guillemets). Lien vide = bouton caché.
 const TELEPHONES = JSON.parse(document.getElementById("catalogue").textContent); // les téléphones sont dans le bloc « catalogue » en haut du fichier
 /* ÉCOUTEURS CIZOXBUDS : photo:"nom-du-fichier.webp" (vide = dessin). stock : nombre de paires disponibles (0 = « Rupture de stock »). dispo:false pour cacher un modèle en rupture. */
@@ -2039,7 +2139,7 @@ function shop(i){
     if(!occ.length&&SHOP_TAB==="occ") SHOP_TAB="pro";
     const tabs=occ.length?`<div class="stabs"><button class="stab${SHOP_TAB==="pro"?" on":""}" data-tab="pro"><b>Reconditionnés</b><small>✅ Garantis 1 mois${nd(pro)?` · ${nd(pro)} dispo`:""}</small></button>${occ.length?`<button class="stab${SHOP_TAB==="occ"?" on":""}" data-tab="occ"><b>Occasions</b><small>Petits prix${nd(occ)?` · ${nd(occ)} dispo`:""}</small></button>`:""}</div>`:"";
     if(SHOP_TAB==="acc")SHOP_TAB="pro";
-    el.innerHTML = TELEPHONES.length? `<div class="cartbar"><button class="cartbtn" type="button">🛒 Mon panier <b>${CART.length}</b></button></div>${tabs}${BF_HTML()+GRADES_H+(SHOP_TAB==="pro"?BUDGET_H(pro)+sec(pro,"Reconditionnés CizoxPhone",""):sec(occ,"Occasions à petit prix",`<p class="gar2 occn">Téléphones d'occasion vendus en l'état décrit dans l'annonce · Test sur place possible avant achat</p>`))+EXTRA_H()}` : "<p>Aucun téléphone disponible pour le moment. Revenez bientôt !</p>"+EXTRA_H();
+    el.innerHTML = TELEPHONES.length? `<div class="cartbar"><button class="cartbtn" type="button">🛒 Mon panier <b>${CART.length}</b></button></div>${tabs}${XMAS_HTML()+BF_HTML()+GRADES_H+(SHOP_TAB==="pro"?BUDGET_H(pro)+sec(pro,"Reconditionnés CizoxPhone",""):sec(occ,"Occasions à petit prix",`<p class="gar2 occn">Téléphones d'occasion vendus en l'état décrit dans l'annonce · Test sur place possible avant achat</p>`))+EXTRA_H()}` : "<p>Aucun téléphone disponible pour le moment. Revenez bientôt !</p>"+EXTRA_H();
     el.querySelectorAll(".stab").forEach(b=>b.onclick=()=>{SHOP_TAB=b.dataset.tab;shop();});
     el.querySelectorAll(".cartbtn").forEach(b=>b.onclick=cartOpen);cartUI();budgetBind();extraBind();accBind();
     el.querySelectorAll(".item").forEach(b=>b.onclick=()=>{shop(+b.dataset.k);el.scrollIntoView({block:"start"})});

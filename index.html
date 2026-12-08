@@ -376,6 +376,7 @@ footer{max-width:1000px;margin:64px auto 0;padding:0 16px calc(96px + env(safe-a
 .xhome .xd{font-size:24px;letter-spacing:6px}
 .xhome h2{margin:6px 0 6px;font:800 clamp(24px,7vw,34px)/1.1 'Sora',system-ui,sans-serif;color:#fff;text-shadow:0 0 16px #ff4d6d}
 .xhome p{margin:0 auto;max-width:34ch;font-size:16.5px;line-height:1.45;color:#ffeccc}.xhome p b{color:#ffd36b}
+.xhome .xcta2{display:block;margin:10px auto 0;padding:10px 18px;border:1.5px solid rgba(255,211,107,.6);border-radius:12px;background:transparent;color:#ffd36b;font:700 15px system-ui,sans-serif;cursor:pointer}.xhome small b{color:#ffd36b}.xhome small s{opacity:.7}
 .xhome small{display:block;margin-top:8px;color:#f3dcc0;font-size:13px}
 .xhome .xcta{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:14px 22px;border:0;border-radius:14px;cursor:pointer;font:800 16px 'Sora',system-ui,sans-serif;color:#2a0a00!important;background:linear-gradient(120deg,#ffd36b,#ff9f43)!important;box-shadow:0 0 22px rgba(255,190,80,.55)}
 @media(max-width:560px){.xhome .xcta{width:100%;justify-content:center}}
@@ -649,6 +650,12 @@ textarea#dgt{width:100%;min-height:90px;box-sizing:border-box;border-radius:14px
 .acc .ai{font-size:30px;width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:rgba(139,47,255,.25);flex:none}
 .acc>div{flex:1;min-width:0}.acc h3{margin:0;font-size:17px}.acc p{margin:4px 0 8px;color:var(--mute);font-size:14px}
 .acc .ap{font-weight:800;font-size:20px;color:#fff}.acc .ap s{color:var(--mute);font-weight:400;font-size:14px;margin-left:6px}
+footer a,footer button,.aamore{display:inline-block;padding-top:8px!important;padding-bottom:8px!important}
+.xpick{margin:6px 0 20px;padding:16px 14px;border-radius:16px;border:1.5px solid rgba(255,211,107,.55);background:linear-gradient(160deg,rgba(255,80,80,.14),rgba(255,211,107,.08))}
+.xpick>b{display:block;font-size:17px;margin-bottom:4px}.xpick p{margin:10px 0 8px;font-size:15px}.xpick .xpok{color:#7dffb0;font-weight:700}
+.xpb{display:grid;grid-template-columns:1fr 1fr;gap:8px}.xpbtn{display:flex;align-items:center;gap:8px;padding:8px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:#fff;font:700 13.5px system-ui,sans-serif;text-align:left;cursor:pointer}
+.xpbtn img{width:46px;height:46px;border-radius:8px;object-fit:cover;flex:none}.xpbtn small{display:block;margin-top:2px;color:#ffd36b;font-size:13px}.xpbtn s{color:#a9a9b6;font-weight:400}
+.xpgo{width:100%;margin-top:12px;padding:13px;border:0;border-radius:12px;font:800 15px system-ui,sans-serif;cursor:pointer}
 .accpromo{margin:0 0 16px;padding:12px 14px;border-radius:14px;border:1.5px solid rgba(255,90,90,.5);background:rgba(255,80,80,.1);font-size:14.5px;line-height:1.45}.accpromo s{color:#a9a9b6}
 .acc .apo{text-decoration:line-through;color:#a9a9b6;font-size:15px;margin-right:4px}.acc .apromo{background:rgba(255,80,80,.16);color:#ff8a8a}.cpo{color:#a9a9b6;font-weight:400;font-size:.85em;text-decoration:line-through}
 .acc .apr{display:inline-block;margin:6px 0 2px;padding:3px 9px;border-radius:999px;background:rgba(37,211,102,.16);color:#7dffb0;font-size:12.5px;font-weight:700}
@@ -709,7 +716,7 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
 [class],button,a{box-shadow:none!important}
 .item,.acc,.rep,.tabs,.card,details,.moi,.cit,.pk,.lv,.ctot,.bkf,.csug,.hcard,.tpick,#cbox{background-color:#18181f!important;border:1px solid #2c2c36!important}
 .tab{background:#18181f!important}
-.tab.on,button.cta,.cta,.aadd,.cpay,.b1,.cartbtn{background:#7c3aed!important;color:#fff!important;border:none!important}
+.tab.on,button.cta,.cta,.aadd,.cpay,.b1,.cartbtn,.xpgo{background:#7c3aed!important;color:#fff!important;border:none!important}
 .hero h1 em,.hero h1 span,.wt span{color:#a78bfa!important}
 .grd{background:rgba(139,92,246,.12)!important;color:#c4b5fd!important;border-color:rgba(139,92,246,.35)!important}
 .grd.pepite{background:rgba(250,204,21,.1)!important;color:#fcd34d!important;border-color:rgba(250,204,21,.35)!important}
@@ -760,8 +767,9 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
 <div class="xd">🎄🎁🎅🎁🎄</div>
 <h2>Offre de Noël</h2>
 <p>Offrez un <b>nouveau téléphone</b> à vos proches… ou à vous-même 😉</p>
-<small>🎧 Écouteurs sans fil offerts pour tout achat d'un téléphone · jusqu'au 24 décembre</small>
+<small>🎧 <b>1 paire d'écouteurs offerte</b> pour tout achat d'un téléphone<br>🎧 Casques CizoxMax dès <b>50 €</b> au lieu de <s>100 €</s> · 🎁 CizoxBox <b>60 €</b> au lieu de <s>70 €</s><br>Jusqu'au 24 décembre</small>
 <button class="xcta" type="button" onclick="tab(2,true)">🎁 Découvrir nos téléphones</button>
+<button class="xcta2" type="button" onclick="tab(4,true)">🎧 Voir les accessoires en promo</button>
 </section>
 <p class="tpick" id="tpick">Que souhaitez-vous faire ? 👇</p>
 <div class="tabs idle" role="tablist">
@@ -1468,7 +1476,7 @@ setInterval(xmasTick,1000);
 document.addEventListener("DOMContentLoaded",()=>{(function(){if(!xmasOn()){const h=document.getElementById("xhome");if(h)h.remove()}
 if(Date.now()>new Date("2026-12-26T23:59:59+01:00").getTime())return;
 const n=document.createElement("div");n.id="neige";n.setAttribute("aria-hidden","true");let s="";
-for(let i=0;i<28;i++){s+=`<i style="left:${Math.random()*100}%;font-size:${8+Math.random()*12}px;opacity:${.45+Math.random()*.5};animation:tombe ${(7+Math.random()*9).toFixed(1)}s linear -${(Math.random()*16).toFixed(1)}s infinite!important">${i%3?"❄":"•"}</i>`}
+for(let i=0;i<10;i++){s+=`<i style="left:${i%2?92+Math.random()*7:Math.random()*7}%;font-size:${8+Math.random()*8}px;opacity:${.3+Math.random()*.3};animation:tombe ${(7+Math.random()*9).toFixed(1)}s linear -${(Math.random()*16).toFixed(1)}s infinite!important">${i%3?"❄":"•"}</i>`}
 n.innerHTML=s;document.body.appendChild(n)})();
 });
 // ACHAT : lbc:"lien de l'annonce Leboncoin" (colle le lien entre les guillemets). Lien vide = bouton caché.
@@ -2033,12 +2041,13 @@ const ACCS={pack:{n:"Pack protection",d:"Coque + verre trempé + protection cam�
  maxblanc:{n:"CizoxMax Blanc",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée · Bluetooth · compatible iPhone et Android",p:100,i:"🎧",img:["acc-cizoxmax-blanc.webp"],maxg:true,max:4,sd:"Casque sans fil avec réduction de bruit intégrée"},
  maxnoir:{n:"CizoxMax Noir",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée · Bluetooth · compatible iPhone et Android",p:100,i:"🎧",img:["acc-cizoxmax-noir.webp"],maxg:true,max:3,sd:"Casque sans fil avec réduction de bruit intégrée"},
  maxbleu:{n:"CizoxMax Bleu",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée · Bluetooth · compatible iPhone et Android",p:100,i:"🎧",img:["acc-cizoxmax-bleu.webp"],maxg:true,max:3,sd:"Casque sans fil avec réduction de bruit intégrée"}};
-// Offre de Noël jusqu'au 25 décembre 2026 inclus : casques CizoxMax 70 € l'unité, 120 € les 2, 50 € l'unité avec un téléphone ; CizoxBox 60 €
-const PROMO_FIN=Date.parse("2026-12-26T00:00:00+01:00"),PROMO=()=>Date.now()<PROMO_FIN;
+// Offre de Noël jusqu'au 24 décembre 2026 inclus : 1 paire d'écouteurs offerte avec un téléphone ; casques CizoxMax 70 € l'unité, 120 € les 2, 50 € l'unité avec un téléphone ; CizoxBox 60 €
+const PROMO_FIN=Date.parse("2026-12-25T00:00:00+01:00"),PROMO=()=>Date.now()<PROMO_FIN;
 if(PROMO()){ACCS.box.old=70;ACCS.box.p=60;["maxblanc","maxnoir","maxbleu"].forEach(k=>{ACCS[k].old=100;ACCS[k].p=70})}
 const BUDS_1=30,BUDS_N=20; // écouteurs : 30 € la première paire, puis 20 € chacune des suivantes (tous modèles confondus)
 const budsN=()=>ACC.filter(a=>ACCS[a.k]&&ACCS[a.k].buds).reduce((x,a)=>x+a.q,0);
-const budsRem=()=>Math.max(0,budsN()-1)*(BUDS_1-BUDS_N);
+const OFFRE_BUDS=()=>PROMO()&&CART.length>0; // offre de Noël : 1 paire d'écouteurs offerte avec un téléphone
+const budsRem=()=>{const n=budsN();return n?(OFFRE_BUDS()?BUDS_1:0)+(n-1)*(BUDS_1-BUDS_N):0};
 let MAX_1=100,MAX_2=150,MAX_TEL=80;if(PROMO()){MAX_1=70;MAX_2=120;MAX_TEL=50} // casques CizoxMax : 100 € l'unité, 150 € les 2, 80 € l'unité avec un téléphone
 const maxN=()=>ACC.filter(a=>ACCS[a.k]&&ACCS[a.k].maxg).reduce((x,a)=>x+a.q,0);
 const maxPrix=n=>{const b=Math.floor(n/2)*MAX_2+(n%2)*MAX_1;return CART.length?Math.min(b,n*MAX_TEL):b};
@@ -2079,9 +2088,9 @@ function cartOpen(){const m=$("#cmod");cartClean();
  if(!L.length&&!ACC.length){h+=`<p class="cempty">Votre panier est vide.</p><button class="cpay" id="cgo">Voir les téléphones</button>`}
  else{h+=L.map(t=>`<div class="cit">${t.photos[0]?`<img src="${esc(t.photos[0])}" alt="">`:""}<div><b>${esc(t.nom)}</b>${grdH(t.grade)}<button class="crm" data-rm="${esc(t.id)}">Retirer</button></div><span class="cp">${esc(t.prix)}</span></div>`).join("");
   h+=ACC.map((a,i)=>`<div class="cit">${accImg(ACCS[a.k],"aci")}<div><b>${esc(accNom(a))}</b><span class="qty"><button data-aq="${i}" data-d="-1" aria-label="Moins">−</button><em>${a.q}</em><button data-aq="${i}" data-d="1" aria-label="Plus"${a.q>=ACCS[a.k].max?" disabled":""}>+</button></span><button class="crm" data-arm="${i}">Retirer</button></div><span class="cp">${ACCS[a.k].old?`<s class="cpo">${eur2(ACCS[a.k].old*a.q)}</s> `:""}${eur2(ACCS[a.k].p*a.q)}</span></div>`).join("");
-  if(budsRem())h+=`<p class="pkr">🎧 Écouteurs : ${BUDS_1} € la première paire puis ${BUDS_N} € les suivantes : -${budsRem()} €</p>`;
+  if(budsRem())h+=`<p class="pkr">${OFFRE_BUDS()?`🎁 1 paire d'écouteurs offerte avec votre téléphone${budsN()>1?`, puis ${BUDS_N} € les suivantes`:""}`:`🎧 Écouteurs : ${BUDS_1} € la première paire puis ${BUDS_N} € les suivantes`} : -${budsRem()} €</p>`;
   if(maxRem())h+=`<p class="pkr">🎧 Casques CizoxMax : ${CART.length?MAX_TEL+" € l'unité avec votre téléphone":MAX_2+" € les 2"} : -${maxRem()} €</p>`;
-  if(L.length){const sug=["budspro2","buds4","box","maxnoir","maxblanc","maxbleu"].filter(k=>!ACC.some(a=>a.k===k)&&!(ACCS[k].maxg&&maxN()));if(sug.length)h+=`<div class="csug"><b>Avec votre iPhone :</b>${sug.map(k=>`<button type="button" class="csgb" data-sug="${k}"><span>${ACCS[k].i} ${esc(ACCS[k].n)}<small>${esc(ACCS[k].sd||"")}</small></span> <em>${ACCS[k].old?`<s class="cpo">${ACCS[k].old} €</s> `:""}+${ACCS[k].buds&&budsN()?BUDS_N:ACCS[k].maxg?MAX_TEL:ACCS[k].p} €</em></button>`).join("")}</div>`}
+  if(L.length){const sug=["budspro2","buds4","box","maxnoir","maxblanc","maxbleu"].filter(k=>!ACC.some(a=>a.k===k)&&!(ACCS[k].maxg&&maxN()));if(sug.length)h+=`<div class="csug"><b>Avec votre iPhone :</b>${sug.map(k=>`<button type="button" class="csgb" data-sug="${k}"><span>${ACCS[k].i} ${esc(ACCS[k].n)}<small>${esc(ACCS[k].sd||"")}</small></span> <em>${ACCS[k].buds&&!budsN()&&OFFRE_BUDS()?`<s class="cpo">${BUDS_1} €</s> Offert 🎁`:`${ACCS[k].old?`<s class="cpo">${ACCS[k].old} €</s> `:""}+${ACCS[k].buds&&budsN()?BUDS_N:ACCS[k].maxg?MAX_TEL:ACCS[k].p} €`}</em></button>`).join("")}</div>`}
   if(packRem())h+=`<p class="pkr">🎉 ${packsN()>=4?"Remise lots de 2 packs":"2 packs protection"} : -${packRem()} €</p>`;
   if(L.length){const ct=L.every(t=>usbcTel(t.nom))?"USB-C":L.every(t=>!usbcTel(t.nom))?"Lightning":"adapté";
   h+=`<label class="pk${PACK?" on":""}"><input type="checkbox" id="pkc"${PACK?" checked":""}><span><b>🛡️ Ajouter le pack protection <i class="rem">-15 €</i></b><small>Coque + verre trempé + protection caméra${L.length>1?" · pour chaque téléphone":""}</small></span><em><span class="was">${PACK_SEUL} €</span>+${PACK_PRIX} €${L.length>1?" ×"+L.length:""}</em></label><label class="pk${CABLE?" on":""}"><input type="checkbox" id="cbc"${CABLE?" checked":""}><span><b>🔌 Ajouter un câble ${ct==="adapté"?"de charge":ct}</b><small>${ct==="adapté"?"Adapté à chaque téléphone":"Compatible avec votre iPhone"}${L.length>1?" · pour chaque téléphone":""}</small></span><em>+${CABLE_PRIX} €${L.length>1?" ×"+L.length:""}</em></label>`;}
@@ -2143,12 +2152,14 @@ function extraBind(){
  f(["alm","alc","alb"],"all",v=>`Bonjour, je cherche un ${v[0]}${v[1]?` (${v[1]})`:""}${v[2]?`, budget ${v[2].replace(/€/g,"").trim()} € maximum`:""}. Pouvez-vous me prévenir quand vous en avez un ?`);
 }
 
-function accsShow(){const e=$("#accs");e.innerHTML=`<div class="cartbar"><button class="cartbtn" type="button">🛒 Mon panier <b>0</b></button></div>`+ACC_H();e.querySelectorAll(".cartbtn").forEach(b=>b.onclick=cartOpen);accBind();cartUI();anim(e,0)}
-function ACC_H(){return `<h2>Accessoires</h2><p class="note">Livrés avec votre commande, ou à récupérer en main propre à Verrières-en-Anjou.</p>${PROMO()?`<p class="accpromo">🎄 <b>Offre de Noël jusqu'au 25 décembre</b> : casques CizoxMax à <b>70 €</b> au lieu de <s>100 €</s>, <b>120 € les 2</b> au lieu de <s>150 €</s>, et <b>50 €</b> l'unité avec l'achat d'un téléphone · CizoxBox 6 en 1 à <b>60 €</b> au lieu de <s>70 €</s></p>`:""}<div class="accs">${["maxnoir","maxblanc","maxbleu","box","budspro2","buds4","pack","lightning","usbc"].filter(k=>ACCS[k]).concat(Object.keys(ACCS).filter(k=>!["maxnoir","maxblanc","maxbleu","box","budspro2","buds4","pack","lightning","usbc"].includes(k))).map(k=>[k,ACCS[k]]).map(([k,a])=>`<div class="acc">${a.img&&a.img[1]?`<div class="aimgs">${a.img.map(u=>`<img src="${u}" alt="${esc(a.n)}" loading="lazy">`).join("")}</div>`:accImg(a,"aim")}<div><h3>${a.n}</h3><p>${a.d}</p>${a.old?`<span class="apo">${a.old} €</span> `:""}<span class="ap">${a.p} €</span>${a.old?`<br><span class="apr apromo">🎄 Offre de Noël : -${a.old-a.p} € jusqu'au 25 décembre</span><br>`:a.buds?`<br><span class="apr">🎧 ${BUDS_1} € la première paire, puis ${BUDS_N} € chacune des suivantes</span><br>`:a.maxg?`<br><span class="apr">🎧 ${MAX_1} € l'unité · ${MAX_2} € les 2 · ${MAX_TEL} € l'unité avec l'achat d'un téléphone</span><br>`:k==="pack"?`<br><span class="apr">💡 ${PACK_PRIX} € seulement avec l'achat d'un téléphone (-15 €)</span><br><span class="apr">🎁 2 packs achetés = -${PACK_DUO} €</span><select id="apm"><option value="">Modèle exact de votre téléphone</option>${MODELES_IPHONE.map(m=>`<option>${esc(m)}</option>`).join("")}<option value="__autre">Autre modèle (Samsung, autre marque…)</option></select><input type="text" id="apa" placeholder="Modèle exact (ex : Samsung Galaxy A54)" hidden>`:"<br>"}<button class="aadd" data-acc="${k}">Ajouter au panier</button></div></div>`).join("")}</div>`}
+function accsShow(){const e=$("#accs");e.innerHTML=`<div class="cartbar"><button class="cartbtn" type="button">🛒 Mon panier <b>0</b></button></div>`+ACC_H();e.querySelectorAll(".cartbtn,.xpgo").forEach(b=>b.onclick=cartOpen);accBind();cartUI();anim(e,0)}
+function XPICK(){if(!PROMO()||!CART.length)return "";const bt=(k,px)=>`<button type="button" class="xpbtn" data-acc="${k}" data-re="1"><img src="${ACCS[k].img[0]}" alt="${esc(ACCS[k].n)}"><span>${esc(ACCS[k].n)}<small>${px}</small></span></button>`;
+ return `<div class="xpick"><b>✅ Votre téléphone est dans le panier !</b>${budsN()?`<p class="xpok">🎁 Vos écouteurs offerts sont dans le panier ✓</p>`:`<p>🎁 Choisissez votre paire d'écouteurs <b>offerte</b> :</p><div class="xpb">${["budspro2","buds4"].map(k=>bt(k,`<s>${BUDS_1} €</s> Offerte`)).join("")}</div>`}<p>🎄 Et avec votre téléphone, profitez aussi de :</p><div class="xpb">${["maxnoir","maxblanc","maxbleu","box"].filter(k=>!ACC.some(a=>a.k===k)).map(k=>bt(k,`<s>${ACCS[k].old} €</s> ${ACCS[k].maxg?MAX_TEL:ACCS[k].p} €`)).join("")}</div><button type="button" class="xpgo">🛒 Voir mon panier</button></div>`}
+function ACC_H(){return `${XPICK()}<h2>Accessoires</h2><p class="note">Livrés avec votre commande, ou à récupérer en main propre à Verrières-en-Anjou.</p>${PROMO()?`<p class="accpromo">🎄 <b>Offre de Noël jusqu'au 24 décembre</b> : casques CizoxMax à <b>70 €</b> au lieu de <s>100 €</s>, <b>120 € les 2</b> au lieu de <s>150 €</s>, et <b>50 €</b> l'unité avec l'achat d'un téléphone · CizoxBox 6 en 1 à <b>60 €</b> au lieu de <s>70 €</s></p>`:""}<div class="accs">${["maxnoir","maxblanc","maxbleu","box","budspro2","buds4","pack","lightning","usbc"].filter(k=>ACCS[k]).concat(Object.keys(ACCS).filter(k=>!["maxnoir","maxblanc","maxbleu","box","budspro2","buds4","pack","lightning","usbc"].includes(k))).map(k=>[k,ACCS[k]]).map(([k,a])=>`<div class="acc">${a.img&&a.img[1]?`<div class="aimgs">${a.img.map(u=>`<img src="${u}" alt="${esc(a.n)}" loading="lazy">`).join("")}</div>`:accImg(a,"aim")}<div><h3>${a.n}</h3><p>${a.d}</p>${a.old?`<span class="apo">${a.old} €</span> `:""}<span class="ap">${a.p} €</span>${a.old?`<br><span class="apr apromo">🎄 Offre de Noël : -${a.old-a.p} € jusqu'au 24 décembre</span><br>`:a.buds?`<br>${PROMO()?`<span class="apr apromo">🎁 Offerte avec l'achat d'un téléphone (1 paire, jusqu'au 24 décembre)</span><br>`:""}<span class="apr">🎧 ${BUDS_1} € la première paire, puis ${BUDS_N} € chacune des suivantes</span><br>`:a.maxg?`<br><span class="apr">🎧 ${MAX_1} € l'unité · ${MAX_2} € les 2 · ${MAX_TEL} € l'unité avec l'achat d'un téléphone</span><br>`:k==="pack"?`<br><span class="apr">💡 ${PACK_PRIX} € seulement avec l'achat d'un téléphone (-15 €)</span><br><span class="apr">🎁 2 packs achetés = -${PACK_DUO} €</span><select id="apm"><option value="">Modèle exact de votre téléphone</option>${MODELES_IPHONE.map(m=>`<option>${esc(m)}</option>`).join("")}<option value="__autre">Autre modèle (Samsung, autre marque…)</option></select><input type="text" id="apa" placeholder="Modèle exact (ex : Samsung Galaxy A54)" hidden>`:"<br>"}<button class="aadd" data-acc="${k}">Ajouter au panier</button></div></div>`).join("")}</div>`}
 function accBind(){const sm=$("#apm"),sa=$("#apa");if(sm)sm.onchange=()=>{sa.hidden=sm.value!=="__autre";sm.style.borderColor="";if(!sa.hidden)sa.focus()};
  document.querySelectorAll("[data-acc]").forEach(b=>b.onclick=()=>{const k=b.dataset.acc;let m="";
  if(ACCS[k].mod){m=sm.value==="__autre"?sa.value.trim():sm.value;if(!m){const f=sm.value==="__autre"?sa:sm;f.focus();f.style.borderColor="#ff6b8a";return}}
- accAdd(k,m);b.classList.add("ok");b.textContent="Ajouté ✓";setTimeout(()=>{b.classList.remove("ok");b.textContent="Ajouter au panier"},1600)})}
+ accAdd(k,m);if(b.dataset.re){accsShow();return}b.classList.add("ok");b.textContent="Ajouté ✓";setTimeout(()=>{b.classList.remove("ok");b.textContent="Ajouter au panier"},1600)})}
 function shop(i){
   const el=$("#achat"), ST={vendu:"Vendu",reserve:"Réservé"};
   const bdg=t=>(t.badges&&t.badges.length)?`<span class="bdg">${t.badges.map(b=>`<i>${esc(b)}</i>`).join("")}</span>`:"";
@@ -2176,7 +2187,7 @@ function shop(i){
     :`<button class="addc${CART.includes(t.id)?" inc":""}" id="addc">${CART.includes(t.id)?"✓ Dans le panier · Voir mon panier":"🛒 Ajouter au panier"}</button><span class="klar">ou payez en <b>3 fois sans frais avec Klarna</b></span><button class="rpk" id="rpbtn">♻️ Payez moins cher : <b>faites reprendre votre ancien iPhone</b></button><button class="rpk rvb" id="rvbtn">📅 <b>Venir le voir et l'acheter sur place</b><small>Rendez-vous d'1 h à Verrières-en-Anjou · gratuit, sans engagement</small></button><div id="rvbook"></div><div class="livr">🚚 <b>Point relais Mondial Relay</b> : 4,99 €<br>🏠 <b>Livraison à domicile</b> : 9,99 €<br>🤝 <b>Main propre</b> à Verrières-en-Anjou : gratuit</div><a class="cta q2" target="_blank" rel="noopener" href="${wa(`Bonjour, j'ai une question sur le ${t.nom} (${pxT(t)}).`)}">Une question ? WhatsApp</a>`;
   el.innerHTML = `<button class="back" id="bk">← Tous les téléphones</button><div class="det"><div>${gal}</div><div><h2>${esc(t.nom)}</h2>${pxH(t)}${t.grade?`<div>${grdH(t.grade)}<p class="gexp">${GRADES[t.grade].d}</p></div>`:""}${bdg(t)}${t.perso?`<p class="gar2 occn">Occasion vendue en l'état décrit</p>`:""}<div class="dsc">${descH(t.desc)}</div>${cta}</div></div>`;
   document.querySelector("#achat #bk").onclick=()=>{shop();el.scrollIntoView({block:"start"})};
-  {const ab=$("#addc"); if(ab) ab.onclick=()=>{if(!CART.includes(t.id)){cartAdd(t.id);ab.classList.add("inc");ab.textContent="✓ Dans le panier · Voir mon panier"}cartOpen()};}
+  {const ab=$("#addc"); if(ab) ab.onclick=()=>{if(!CART.includes(t.id)){cartAdd(t.id);ab.classList.add("inc");ab.textContent="✓ Dans le panier · Voir mon panier";if(PROMO()){tab(4);setTimeout(()=>{const x=$(".xpick"),tb=$(".tabs");if(x)scrollTo({top:x.getBoundingClientRect().top+scrollY-(getComputedStyle(tb).position==="sticky"?tb.offsetHeight:0)-16,behavior:"smooth"})},60);return}}cartOpen()};}
   {const rb=$("#rpbtn"); if(rb) rb.onclick=()=>reprise(i);}
   {const vb=$("#rvbtn"); if(vb) vb.onclick=()=>rvStart(t);}
   [...el.children].forEach((k,j)=>{k.classList.add("rise");k.style.animationDelay=j*40+"ms"});
@@ -2443,7 +2454,7 @@ document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>tab(+b.dataset.
 if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("vis");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});document.querySelectorAll(".rvl").forEach((e,i)=>{e.style.transitionDelay=(e.parentElement.classList.contains("svc")?(i%3)*70:0)+"ms";io.observe(e)})}
 else document.querySelectorAll(".rvl").forEach(e=>e.classList.add("vis"));
 /* Le bouton WhatsApp flottant se cache quand un bouton vert est déjà à l'écran */
-function fabCheck(){const on=[...document.querySelectorAll(".cta,footer,.fin .oc")].some(e=>{if(!e.offsetParent)return false;const r=e.getBoundingClientRect();return r.top<innerHeight-40&&r.bottom>0});$("#fab").classList.toggle("off",on)}
+function fabCheck(){const on=[...document.querySelectorAll(".cta,footer,.fin .oc,.tabs")].some(e=>{if(!e.offsetParent)return false;const r=e.getBoundingClientRect();return r.top<innerHeight-40&&r.bottom>0});$("#fab").classList.toggle("off",on)}
 let fT=0;addEventListener("scroll",()=>{if(!fT)fT=requestAnimationFrame(()=>{fT=0;fabCheck()})},{passive:true});
 document.addEventListener("click",()=>setTimeout(fabCheck,450));
 fabCheck();

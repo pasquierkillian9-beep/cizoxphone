@@ -948,7 +948,7 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
   "nom": "iPhone 13 mini 128 Go Minuit",
   "prix": "250 €",
   "grade": "diamant",
-  "statut": "",
+  "statut": "vendu",
   "badges": [
    "Batterie neuve 100 %",
    "Format compact",
@@ -967,7 +967,7 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
   "nom": "iPhone 12 Pro 128 Go Argent",
   "prix": "250 €",
   "grade": "diamant",
-  "statut": "",
+  "statut": "vendu",
   "badges": [
    "Batterie neuve 100 %",
    "Triple caméra",
@@ -986,7 +986,7 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
   "nom": "iPhone 12 mini 128 Go Noir",
   "prix": "210 €",
   "grade": "diamant",
-  "statut": "",
+  "statut": "vendu",
   "badges": [
    "Batterie d'origine 97 %",
    "Format compact",
@@ -2033,12 +2033,12 @@ const descH=d=>esc(d).split(/\n(?=## )/).map(b=>b.startsWith("## ")?`<h3>${b.sli
 let CART=[],LV="relais",RELAIS=null,PACK=false,CABLE=false,ACC=[];
 const PACK_PRIX=25,PACK_SEUL=40,PACK_NOM="Pack protection : coque + verre trempé + protection caméra",CABLE_PRIX=15,CABLE_NOM="Chargeur rapide 35 W + câble";
 const ACCS={pack:{n:"Pack protection",d:"Coque + verre trempé + protection caméra, adaptés à votre téléphone",p:PACK_SEUL,i:"🛡️",img:["acc-pack-2.webp","acc-pack.webp"],mod:true,max:10},
- lightning:{n:"Chargeur rapide 35 W Lightning",d:"Prise secteur 35 W + câble USB-C vers Lightning · pour iPhone 14 et plus anciens",p:15,i:"🔌",img:["acc-chargeur-lightning.webp"],max:29,sd:"Chargeur rapide 35 W + câble Lightning"},
+ lightning:{n:"Chargeur rapide 35 W Lightning",d:"Prise secteur 35 W + câble USB-C vers Lightning · pour iPhone 14 et plus anciens",p:15,i:"🔌",img:["acc-chargeur-lightning.webp"],max:27,sd:"Chargeur rapide 35 W + câble Lightning"},
  usbc:{n:"Chargeur rapide 35 W USB-C",d:"Prise secteur 35 W + câble USB-C vers USB-C · pour iPhone 15 et plus récents, et la plupart des Android",p:15,i:"⚡",img:["acc-chargeur-usbc.webp"],max:31,sd:"Chargeur rapide 35 W + câble USB-C"},
  budspro2:{n:"CizoxBuds Pro 2",d:"Écouteurs sans fil intra-auriculaires avec étui de charge · Bluetooth · compatibles iPhone et Android",p:30,i:"🎧",img:["acc-cizoxbuds-pro2.webp"],buds:true,max:7,sd:"Écouteurs sans fil intra-auriculaires avec étui de charge"},
- buds4:{n:"CizoxBuds 4",d:"Écouteurs sans fil nouvelle génération avec étui de charge · Bluetooth · compatibles iPhone et Android",p:30,i:"🎧",img:["acc-cizoxbuds-4.webp"],buds:true,max:9,sd:"Écouteurs sans fil nouvelle génération avec étui de charge"},
+ buds4:{n:"CizoxBuds 4",d:"Écouteurs sans fil nouvelle génération avec étui de charge · Bluetooth · compatibles iPhone et Android",p:30,i:"🎧",img:["acc-cizoxbuds-4.webp"],buds:true,max:8,sd:"Écouteurs sans fil nouvelle génération avec étui de charge"},
  box:{n:"CizoxBox 6 en 1",d:"Le coffret complet : CizoxBuds Pro 2, CizoxWatch (montre connectée), batterie externe MagSafe, câble, chargeur secteur, chargeur à induction MagSafe et chargeur à induction pour la montre.",p:70,i:"🎁",img:["acc-cizoxbox.webp"],max:8,sd:"Coffret : écouteurs, montre connectée, batterie MagSafe, câble, chargeur et 2 chargeurs à induction"},
- maxblanc:{n:"CizoxMax Blanc",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée · Bluetooth · compatible iPhone et Android",p:100,i:"🎧",img:["acc-cizoxmax-blanc.webp"],maxg:true,max:5,sd:"Casque sans fil avec réduction de bruit intégrée"},
+ maxblanc:{n:"CizoxMax Blanc",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée · Bluetooth · compatible iPhone et Android",p:100,i:"🎧",img:["acc-cizoxmax-blanc.webp"],maxg:true,max:3,sd:"Casque sans fil avec réduction de bruit intégrée"},
  maxnoir:{n:"CizoxMax Noir",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée · Bluetooth · compatible iPhone et Android",p:100,i:"🎧",img:["acc-cizoxmax-noir.webp"],maxg:true,max:5,sd:"Casque sans fil avec réduction de bruit intégrée"},
  maxbleu:{n:"CizoxMax Bleu",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée · Bluetooth · compatible iPhone et Android",p:100,i:"🎧",img:["acc-cizoxmax-bleu.webp"],maxg:true,max:1,sd:"Casque sans fil avec réduction de bruit intégrée"},
  maxrouge:{n:"CizoxMax Rouge",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée · Bluetooth · compatible iPhone et Android",p:100,i:"🎧",img:["acc-cizoxmax-rouge.webp"],maxg:true,max:2,sd:"Casque sans fil avec réduction de bruit intégrée"}};

@@ -656,6 +656,7 @@ footer a,footer button,.aamore{display:inline-block;padding-top:8px!important;pa
 .xpb{display:grid;grid-template-columns:1fr 1fr;gap:8px}.xpbtn{display:flex;align-items:center;gap:8px;padding:8px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:#fff;font:700 13.5px system-ui,sans-serif;text-align:left;cursor:pointer}
 .xpbtn img{width:46px;height:46px;border-radius:8px;object-fit:cover;flex:none}.xpbtn small{display:block;margin-top:2px;color:#ffd36b;font-size:13px}.xpbtn s{color:#a9a9b6;font-weight:400}
 .xpgo{width:100%;margin-top:12px;padding:13px;border:0;border-radius:12px;font:800 15px system-ui,sans-serif;cursor:pointer}
+.accgros{margin:0 0 14px;padding:11px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);font-size:14.5px;line-height:1.45}.accgros a{color:#7dffb0;font-weight:700}
 .accpromo{margin:0 0 16px;padding:12px 14px;border-radius:14px;border:1.5px solid rgba(255,90,90,.5);background:rgba(255,80,80,.1);font-size:14.5px;line-height:1.45}.accpromo s{color:#a9a9b6}
 .acc .apo{text-decoration:line-through;color:#a9a9b6;font-size:15px;margin-right:4px}.acc .apromo{background:rgba(255,80,80,.16);color:#ff8a8a}.cpo{color:#a9a9b6;font-weight:400;font-size:.85em;text-decoration:line-through}
 .acc .apr{display:inline-block;margin:6px 0 2px;padding:3px 9px;border-radius:999px;background:rgba(37,211,102,.16);color:#7dffb0;font-size:12.5px;font-weight:700}
@@ -869,6 +870,24 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
 <script type="application/json" id="catalogue">
 [
  {
+  "id": "iphone-13-128-go-lumiere-stellaire-batterie-100",
+  "nom": "iPhone 13 128 Go Lumière stellaire",
+  "prix": "280 €",
+  "grade": "diamant",
+  "statut": "",
+  "badges": [
+   "Batterie neuve 100 %",
+   "Garantie 1 mois"
+  ],
+  "photos": [
+   "iphone-13-lumiere-stellaire-b-1.webp",
+   "iphone-13-lumiere-stellaire-b-2.webp",
+   "iphone-13-lumiere-stellaire-b-3.webp",
+   "iphone-13-lumiere-stellaire-b-4.webp"
+  ],
+  "desc": "Un iPhone 13 Lumière stellaire en très bel état, avec une batterie neuve à 100 %. Puce A15 Bionic, écran OLED 6,1\" et double appareil photo avec mode Cinématique.\n\n## 🎄 Offre de Noël\n🎁 Jusqu'au 24 décembre : une paire d'écouteurs sans fil OFFERTE au choix (CizoxBuds Pro 2 ou CizoxBuds 4) + câble de charge offert.\n\n## L'état\n💎 Grade Diamant : très bel état, dos et écran propres.\n\n## Batterie\n🔋 Batterie neuve, capacité 100 %.\nBatterie compatible (non Apple) : l'iPhone affiche « impossible de vérifier » dans les réglages. C'est normal et ça ne change rien au fonctionnement.\n\n## Pièces changées\n• Batterie neuve compatible\n\n## Testé et vérifié\n• Face ID, appareils photo, haut-parleurs et micro fonctionnent parfaitement\n• Débloqué tout opérateur, iCloud libre\n• Testé et vérifié avant la vente\n\n## Caractéristiques\n• Écran 6,1\" Super Retina XDR OLED, protection Ceramic Shield\n• Puce A15 Bionic · 5G · MagSafe\n• Double appareil photo 12 Mpx (grand-angle + ultra grand-angle), mode Cinématique\n• Face ID · Port Lightning · 128 Go de stockage\n\n## Dans la boîte\n• Câble de charge\n• Écouteurs sans fil au choix (offre de Noël)\n\n## Garantie\n✅ Garantie 1 mois CizoxPhone, sauf casse et oxydation."
+ },
+ {
   "id": "iphone-15-128-go-bleu",
   "nom": "iPhone 15 128 Go Bleu",
   "prix": "470 €",
@@ -892,7 +911,7 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
   "nom": "iPhone 15 128 Go Noir",
   "prix": "430 €",
   "grade": "diamant",
-  "statut": "",
+  "statut": "reserve",
   "badges": [
    "Comme neuf",
    "Batterie neuve 100 %",
@@ -929,7 +948,7 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
   "nom": "iPhone 14 128 Go Mauve",
   "prix": "300 €",
   "grade": "diamant",
-  "statut": "",
+  "statut": "vendu",
   "badges": [
    "Batterie neuve 100 %",
    "Boîte d'origine",
@@ -2033,15 +2052,15 @@ const descH=d=>esc(d).split(/\n(?=## )/).map(b=>b.startsWith("## ")?`<h3>${b.sli
 let CART=[],LV="relais",RELAIS=null,PACK=false,CABLE=false,ACC=[];
 const PACK_PRIX=25,PACK_SEUL=40,PACK_NOM="Pack protection : coque + verre trempé + protection caméra",CABLE_PRIX=15,CABLE_NOM="Chargeur rapide 35 W + câble";
 const ACCS={pack:{n:"Pack protection",d:"Coque + verre trempé + protection caméra, adaptés à votre téléphone",p:PACK_SEUL,i:"🛡️",img:["acc-pack-2.webp","acc-pack.webp"],mod:true,max:10},
- lightning:{n:"Chargeur rapide 35 W Lightning",d:"Prise secteur 35 W + câble USB-C vers Lightning · pour iPhone 14 et plus anciens",p:15,i:"🔌",img:["acc-chargeur-lightning.webp"],max:27,sd:"Chargeur rapide 35 W + câble Lightning"},
- usbc:{n:"Chargeur rapide 35 W USB-C",d:"Prise secteur 35 W + câble USB-C vers USB-C · pour iPhone 15 et plus récents, et la plupart des Android",p:15,i:"⚡",img:["acc-chargeur-usbc.webp"],max:31,sd:"Chargeur rapide 35 W + câble USB-C"},
+ lightning:{n:"Chargeur rapide 35 W Lightning",d:"Chargeur rapide 35 W avec son câble USB-C vers Lightning : rechargez votre iPhone bien plus vite qu'avec un vieux chargeur 5 W. Pour iPhone 14 et plus anciens (et iPad avec port Lightning). Neuf, en boîte.",p:15,i:"🔌",img:["acc-chargeur-lightning.webp"],max:27,sd:"Chargeur rapide 35 W + câble Lightning"},
+ usbc:{n:"Chargeur rapide 35 W USB-C",d:"Chargeur rapide 35 W avec son câble USB-C vers USB-C : la charge rapide pour iPhone 15, 16 et 17, iPad, et la plupart des Android et des écouteurs USB-C. Neuf, en boîte.",p:15,i:"⚡",img:["acc-chargeur-usbc.webp"],max:31,sd:"Chargeur rapide 35 W + câble USB-C"},
  budspro2:{n:"CizoxBuds Pro 2",d:"Écouteurs sans fil intra-auriculaires avec étui de charge · Bluetooth · compatibles iPhone et Android",p:30,i:"🎧",img:["acc-cizoxbuds-pro2.webp"],buds:true,max:7,sd:"Écouteurs sans fil intra-auriculaires avec étui de charge"},
  buds4:{n:"CizoxBuds 4",d:"Écouteurs sans fil nouvelle génération avec étui de charge · Bluetooth · compatibles iPhone et Android",p:30,i:"🎧",img:["acc-cizoxbuds-4.webp"],buds:true,max:8,sd:"Écouteurs sans fil nouvelle génération avec étui de charge"},
- box:{n:"CizoxBox 6 en 1",d:"Le coffret complet : CizoxBuds Pro 2, CizoxWatch (montre connectée), batterie externe MagSafe, câble, chargeur secteur, chargeur à induction MagSafe et chargeur à induction pour la montre.",p:70,i:"🎁",img:["acc-cizoxbox.webp"],max:8,sd:"Coffret : écouteurs, montre connectée, batterie MagSafe, câble, chargeur et 2 chargeurs à induction"},
- maxblanc:{n:"CizoxMax Blanc",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée · Bluetooth · compatible iPhone et Android",p:100,i:"🎧",img:["acc-cizoxmax-blanc.webp"],maxg:true,max:3,sd:"Casque sans fil avec réduction de bruit intégrée"},
- maxnoir:{n:"CizoxMax Noir",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée · Bluetooth · compatible iPhone et Android",p:100,i:"🎧",img:["acc-cizoxmax-noir.webp"],maxg:true,max:5,sd:"Casque sans fil avec réduction de bruit intégrée"},
- maxbleu:{n:"CizoxMax Bleu",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée · Bluetooth · compatible iPhone et Android",p:100,i:"🎧",img:["acc-cizoxmax-bleu.webp"],maxg:true,max:1,sd:"Casque sans fil avec réduction de bruit intégrée"},
- maxrouge:{n:"CizoxMax Rouge",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée · Bluetooth · compatible iPhone et Android",p:100,i:"🎧",img:["acc-cizoxmax-rouge.webp"],maxg:true,max:2,sd:"Casque sans fil avec réduction de bruit intégrée"}};
+ box:{n:"CizoxBox 6 en 1",d:"Le coffret cadeau tout-en-un : écouteurs sans fil CizoxBuds Pro 2, montre connectée CizoxWatch, batterie externe MagSafe, chargeur secteur avec câble, chargeur à induction MagSafe et chargeur à induction pour la montre. Tout ce qu'il faut pour équiper un iPhone d'un coup, dans une seule boîte. Neuf, idéal pour Noël.",p:70,i:"🎁",img:["acc-cizoxbox.webp"],max:8,sd:"Coffret : écouteurs, montre connectée, batterie MagSafe, câble, chargeur et 2 chargeurs à induction"},
+ maxblanc:{n:"CizoxMax Blanc",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée : coupez-vous du bruit dans le bus, au travail ou en voyage. Coussinets enveloppants pour un bon confort sur la durée, connexion Bluetooth rapide, compatible iPhone et Android. Livré neuf dans sa boîte, idéal en cadeau de Noël.",p:100,i:"🎧",img:["acc-cizoxmax-blanc.webp"],maxg:true,max:3,sd:"Casque sans fil avec réduction de bruit intégrée"},
+ maxnoir:{n:"CizoxMax Noir",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée : coupez-vous du bruit dans le bus, au travail ou en voyage. Coussinets enveloppants pour un bon confort sur la durée, connexion Bluetooth rapide, compatible iPhone et Android. Livré neuf dans sa boîte, idéal en cadeau de Noël.",p:100,i:"🎧",img:["acc-cizoxmax-noir.webp"],maxg:true,max:5,sd:"Casque sans fil avec réduction de bruit intégrée"},
+ maxbleu:{n:"CizoxMax Bleu",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée : coupez-vous du bruit dans le bus, au travail ou en voyage. Coussinets enveloppants pour un bon confort sur la durée, connexion Bluetooth rapide, compatible iPhone et Android. Livré neuf dans sa boîte, idéal en cadeau de Noël.",p:100,i:"🎧",img:["acc-cizoxmax-bleu.webp"],maxg:true,max:1,sd:"Casque sans fil avec réduction de bruit intégrée"},
+ maxrouge:{n:"CizoxMax Rouge",d:"Casque sans fil circum-auriculaire avec réduction de bruit intégrée : coupez-vous du bruit dans le bus, au travail ou en voyage. Coussinets enveloppants pour un bon confort sur la durée, connexion Bluetooth rapide, compatible iPhone et Android. Livré neuf dans sa boîte, idéal en cadeau de Noël.",p:100,i:"🎧",img:["acc-cizoxmax-rouge.webp"],maxg:true,max:2,sd:"Casque sans fil avec réduction de bruit intégrée"}};
 // Offre de Noël jusqu'au 24 décembre 2026 inclus : 1 paire d'écouteurs offerte avec un téléphone ; casques CizoxMax 70 € l'unité, 120 € les 2, 50 € l'unité avec un téléphone ; CizoxBox 60 €
 const PROMO_FIN=Date.parse("2026-12-25T00:00:00+01:00"),PROMO=()=>Date.now()<PROMO_FIN;
 if(PROMO()){ACCS.box.old=70;ACCS.box.p=60;["maxblanc","maxnoir","maxbleu","maxrouge"].forEach(k=>{ACCS[k].old=100;ACCS[k].p=70})}
@@ -2156,7 +2175,7 @@ function extraBind(){
 function accsShow(){const e=$("#accs");e.innerHTML=`<div class="cartbar"><button class="cartbtn" type="button">🛒 Mon panier <b>0</b></button></div>`+ACC_H();e.querySelectorAll(".cartbtn,.xpgo").forEach(b=>b.onclick=cartOpen);accBind();cartUI();anim(e,0)}
 function XPICK(){if(!PROMO()||!CART.length)return "";const bt=(k,px)=>`<button type="button" class="xpbtn" data-acc="${k}" data-re="1"><img src="${ACCS[k].img[0]}" alt="${esc(ACCS[k].n)}"><span>${esc(ACCS[k].n)}<small>${px}</small></span></button>`;
  return `<div class="xpick"><b>✅ Votre téléphone est dans le panier !</b>${budsN()?`<p class="xpok">🎁 Vos écouteurs offerts sont dans le panier ✓</p>`:`<p>🎁 Choisissez votre paire d'écouteurs <b>offerte</b> :</p><div class="xpb">${["budspro2","buds4"].map(k=>bt(k,`<s>${BUDS_1} €</s> Offerte`)).join("")}</div>`}<p>🎄 Et avec votre téléphone, profitez aussi de :</p><div class="xpb">${["maxnoir","maxblanc","maxbleu","maxrouge","box"].filter(k=>!ACC.some(a=>a.k===k)).map(k=>bt(k,`<s>${ACCS[k].old} €</s> ${ACCS[k].maxg?MAX_TEL:ACCS[k].p} €`)).join("")}</div><button type="button" class="xpgo">🛒 Voir mon panier</button></div>`}
-function ACC_H(){return `${XPICK()}<h2>Accessoires</h2><p class="note">Livrés avec votre commande, ou à récupérer en main propre à Verrières-en-Anjou.</p>${PROMO()?`<p class="accpromo">🎄 <b>Offre de Noël jusqu'au 24 décembre</b> : casques CizoxMax à <b>70 €</b> au lieu de <s>100 €</s>, <b>120 € les 2</b> au lieu de <s>150 €</s>, et <b>50 €</b> l'unité avec l'achat d'un téléphone · CizoxBox 6 en 1 à <b>60 €</b> au lieu de <s>70 €</s></p>`:""}<div class="accs">${["maxnoir","maxblanc","maxbleu","maxrouge","usbc","lightning","box","budspro2","buds4","pack"].filter(k=>ACCS[k]).concat(Object.keys(ACCS).filter(k=>!["maxnoir","maxblanc","maxbleu","maxrouge","usbc","lightning","box","budspro2","buds4","pack"].includes(k))).map(k=>[k,ACCS[k]]).map(([k,a])=>`<div class="acc">${a.img&&a.img[1]?`<div class="aimgs">${a.img.map(u=>`<img src="${u}" alt="${esc(a.n)}" loading="lazy">`).join("")}</div>`:accImg(a,"aim")}<div><h3>${a.n}</h3><p>${a.d}</p>${a.old?`<span class="apo">${a.old} €</span> `:""}<span class="ap">${a.p} €</span>${a.old?`<br><span class="apr apromo">🎄 Offre de Noël : -${a.old-a.p} € jusqu'au 24 décembre</span><br>`:a.buds?`<br>${PROMO()?`<span class="apr apromo">🎁 Offerte avec l'achat d'un téléphone (1 paire, jusqu'au 24 décembre)</span><br>`:""}<span class="apr">🎧 ${BUDS_1} € la première paire, puis ${BUDS_N} € chacune des suivantes</span><br>`:a.maxg?`<br><span class="apr">🎧 ${MAX_1} € l'unité · ${MAX_2} € les 2 · ${MAX_TEL} € l'unité avec l'achat d'un téléphone</span><br>`:k==="pack"?`<br><span class="apr">💡 ${PACK_PRIX} € seulement avec l'achat d'un téléphone (-15 €)</span><br><span class="apr">🎁 2 packs achetés = -${PACK_DUO} €</span><select id="apm"><option value="">Modèle exact de votre téléphone</option>${MODELES_IPHONE.map(m=>`<option>${esc(m)}</option>`).join("")}<option value="__autre">Autre modèle (Samsung, autre marque…)</option></select><input type="text" id="apa" placeholder="Modèle exact (ex : Samsung Galaxy A54)" hidden>`:"<br>"}<button class="aadd" data-acc="${k}">Ajouter au panier</button></div></div>`).join("")}</div>`}
+function ACC_H(){return `${XPICK()}<h2>Accessoires</h2><p class="note">Livrés avec votre commande, ou à récupérer en main propre à Verrières-en-Anjou.</p><p class="accgros">📦 <b>Vente en gros possible</b> sur tous les accessoires (revendeurs, boutiques, comités d'entreprise) : <a href="https://wa.me/33659006184?text=${encodeURIComponent("Bonjour, je suis intéressé par vos accessoires en gros. Pouvez-vous m'envoyer vos tarifs ?")}" target="_blank" rel="noopener">demandez vos tarifs sur WhatsApp</a>.</p>${PROMO()?`<p class="accpromo">🎄 <b>Offre de Noël jusqu'au 24 décembre</b> : casques CizoxMax à <b>70 €</b> au lieu de <s>100 €</s>, <b>120 € les 2</b> au lieu de <s>150 €</s>, et <b>50 €</b> l'unité avec l'achat d'un téléphone · CizoxBox 6 en 1 à <b>60 €</b> au lieu de <s>70 €</s></p>`:""}<div class="accs">${["maxnoir","maxblanc","maxbleu","maxrouge","usbc","lightning","box","budspro2","buds4","pack"].filter(k=>ACCS[k]).concat(Object.keys(ACCS).filter(k=>!["maxnoir","maxblanc","maxbleu","maxrouge","usbc","lightning","box","budspro2","buds4","pack"].includes(k))).map(k=>[k,ACCS[k]]).map(([k,a])=>`<div class="acc">${a.img&&a.img[1]?`<div class="aimgs">${a.img.map(u=>`<img src="${u}" alt="${esc(a.n)}" loading="lazy">`).join("")}</div>`:accImg(a,"aim")}<div><h3>${a.n}</h3><p>${a.d}</p>${a.old?`<span class="apo">${a.old} €</span> `:""}<span class="ap">${a.p} €</span>${a.old?`<br><span class="apr apromo">🎄 Offre de Noël : -${a.old-a.p} € jusqu'au 24 décembre</span><br>`:a.buds?`<br>${PROMO()?`<span class="apr apromo">🎁 Offerte avec l'achat d'un téléphone (1 paire, jusqu'au 24 décembre)</span><br>`:""}<span class="apr">🎧 ${BUDS_1} € la première paire, puis ${BUDS_N} € chacune des suivantes</span><br>`:a.maxg?`<br><span class="apr">🎧 ${MAX_1} € l'unité · ${MAX_2} € les 2 · ${MAX_TEL} € l'unité avec l'achat d'un téléphone</span><br>`:k==="pack"?`<br><span class="apr">💡 ${PACK_PRIX} € seulement avec l'achat d'un téléphone (-15 €)</span><br><span class="apr">🎁 2 packs achetés = -${PACK_DUO} €</span><select id="apm"><option value="">Modèle exact de votre téléphone</option>${MODELES_IPHONE.map(m=>`<option>${esc(m)}</option>`).join("")}<option value="__autre">Autre modèle (Samsung, autre marque…)</option></select><input type="text" id="apa" placeholder="Modèle exact (ex : Samsung Galaxy A54)" hidden>`:"<br>"}<button class="aadd" data-acc="${k}">Ajouter au panier</button></div></div>`).join("")}</div>`}
 function accBind(){const sm=$("#apm"),sa=$("#apa");if(sm)sm.onchange=()=>{sa.hidden=sm.value!=="__autre";sm.style.borderColor="";if(!sa.hidden)sa.focus()};
  document.querySelectorAll("[data-acc]").forEach(b=>b.onclick=()=>{const k=b.dataset.acc;let m="";
  if(ACCS[k].mod){m=sm.value==="__autre"?sa.value.trim():sm.value;if(!m){const f=sm.value==="__autre"?sa:sm;f.focus();f.style.borderColor="#ff6b8a";return}}

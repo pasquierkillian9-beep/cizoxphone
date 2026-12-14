@@ -2189,11 +2189,11 @@ function payOk(){let rk=false;try{rk=localStorage.getItem("cz_rpok")==="1";local
 
 let SHOP_TAB="pro",BUDGET=0;
 function BUDGET_H(l){const P=l.filter(([t])=>t.statut!=="vendu").map(([t])=>num(pxT(t))).filter(x=>x>0);if(P.length<2)return"";
- const mn=Math.floor(Math.min(...P)/10)*10,mx=Math.ceil(Math.max(...P)/10)*10;if(!BUDGET||BUDGET>mx||BUDGET<mn)BUDGET=mx;
+ const mn=Math.floor(Math.min(...P)/10)*10,mx=Math.ceil(Math.max(...P)/10)*10;if(mn>=mx)return"";if(!BUDGET||BUDGET>mx||BUDGET<mn)BUDGET=mx;
  return `<div class="k3x"><span class="k3i">💳</span><span><b>Payez en 3 fois sans frais</b><small>avec Klarna, directement au moment du paiement</small></span></div><section class="bdgt"><div class="bdh"><b>💶 Mon budget</b><span>jusqu'à <em id="bgv">${BUDGET} €</em></span></div><input type="range" id="bgr" min="${mn}" max="${mx}" step="10" value="${BUDGET}" aria-label="Budget maximum"><div class="bdl"><span>${mn} €</span><span>${mx} €</span></div><p class="bdn" id="bgn"></p></section>`}
 function budgetBind(){const r=$("#bgr");if(!r)return;
  const up=()=>{BUDGET=+r.value;$("#bgv").textContent=BUDGET+" €";r.style.setProperty("--p",((r.value-r.min)/(r.max-r.min)*100)+"%");
-  let n=0;document.querySelectorAll("#achat .item").forEach(c=>{const ok=+c.dataset.p<=BUDGET;c.hidden=!ok;if(ok&&!c.classList.contains("sold"))n++});
+  let n=0;document.querySelectorAll("#achat .item").forEach(c=>{const ok=c.classList.contains("sold")||+c.dataset.p<=BUDGET;c.hidden=!ok;if(ok&&!c.classList.contains("sold"))n++});
   $("#bgn").textContent=n?`${n} téléphone${n>1?"s":""} disponible${n>1?"s":""} dans votre budget`:"Aucun téléphone disponible dans ce budget pour le moment. Écrivez-moi sur WhatsApp, je vous en trouve un !"};
  r.oninput=up;up()}
 

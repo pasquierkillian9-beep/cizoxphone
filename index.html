@@ -803,6 +803,23 @@ body{padding-bottom:150px!important}
 .tabs{position:static!important}.fhero #open{display:none!important}
 @media(min-width:900px){.fhd{display:flex}.fbar{display:none}body{padding-bottom:0!important}.fab,.cartfab{bottom:20px!important}.ffeat{grid-template-columns:repeat(4,1fr)}.fh{padding:16px 4px}}
 @media(max-width:420px){.fhl small{letter-spacing:.14em;font-size:9px}.fhb{font-size:12px;padding:8px 10px}.fhl b{font-size:19px}}
+
+/* Tunnel réparation (étapes numérotées) */
+.tabs,.tpick{display:none!important}
+#repar .crumbs{display:none!important}
+.fst{margin:0 0 30px}.fpi{margin:30px 0 22px}.fpi h2{font-size:clamp(30px,7.5vw,48px)!important;line-height:1.08!important;margin:4px 0 10px!important}
+.fsh{display:flex!important;align-items:center;gap:14px;font-size:clamp(24px,6vw,32px)!important;text-transform:uppercase;margin:0 0 16px!important}
+.fsh i{flex:0 0 38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#26262f;color:#a9a9b6;font-style:normal!important;font-size:17px;font-weight:800}
+.fsh i.ok{background:#8b5cf6;color:#fff}
+.fbr{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fbrb,.fmod{text-align:left;padding:18px 16px;border-radius:14px;border:1.5px solid #2c2c36!important;background:#18181f!important;color:#fff;cursor:pointer;font-size:17px;line-height:1.35}
+.fbrb b{display:block;font-size:18px}.fbrb small{display:block;color:#a9a9b6;font-size:14px;margin-top:4px}
+.fbrb.on,.fmod.on{border-color:#8b5cf6!important;background:rgba(139,92,246,.16)!important}
+.fsq{width:100%;box-sizing:border-box;padding:16px;border-radius:14px;border:1.5px solid #2c2c36;background:#18181f;color:#fff;font-size:17px;margin-bottom:12px}
+.fmods{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-height:430px;overflow:auto;padding-right:4px}
+.fmod.aut{color:#c4b5fd}
+.fsuivi{color:#a9a9b6;font-size:15px;margin:-10px 0 26px}.fsuivi button{background:none;border:0;color:#a78bfa;font-weight:800;font-size:15px;cursor:pointer;padding:0}
+@media(min-width:900px){.fbr{grid-template-columns:repeat(3,1fr)}.fmods{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head>
 <body>
@@ -1698,25 +1715,25 @@ const repList=()=>S.brand==="Samsung"?SAMR:repairsIphone(S.model);
 function crumbs(){const st=[["Marque",S.brand?BRANDS.find(x=>x[0]===S.brand)[1]:""],["Modèle",S.brand==="Autre modèle"?"":S.model==="__autre"?"Autre modèle":S.model||""],["Réparation",S.rep||""]];
  const cur=!S.brand?0:!S.model||S.brand==="Autre modèle"?1:2;
  return `<nav class="crumbs" aria-label="Étapes">${st.map(([t,v],i)=>`<button class="cr${i===cur?" on":""}${i<cur?" ok":""}" data-go="${i}"${i>cur?" disabled":""}><b>${i<cur?"✓":i+1}</b><span>${t}${v&&i<cur?`<small>${esc(v)}</small>`:""}</span></button>`).join('<i class="crl"></i>')}</nav>`}
+function STEP1(){return `<div class="fpi"><small class="ey">Prix immédiat</small><h2>Le prix de votre réparation, tout de suite.</h2><p class="note">iPhone, Samsung et autres marques. Choisissez votre téléphone et votre réparation : le prix s'affiche, et vous réservez votre créneau en ligne.</p></div><section class="rs fst" id="fs1"><h2 class="fsh"><i class="${S.brand?"ok":""}">1</i>Votre marque</h2><div class="fbr">${BRANDS.map(([k,n,d])=>`<button class="fbrb${S.brand===k?" on":""}" data-brand="${esc(k)}"><b>${k==="iPhone"?"Apple":k==="Samsung"?"Samsung":"Autre marque"}</b><small>${k==="iPhone"?"iPhone":k==="Samsung"?"Galaxy S et A":"Xiaomi, Huawei, Oppo, Honor…"}</small></button>`).join("")}</div></section>`}
+function STEP2(){const ip=S.brand==="iPhone";const L=ip?MODELES_IPHONE.slice().reverse():GRP.map(g=>g[0]);
+ return `<section class="rs fst" id="fs2"><h2 class="fsh"><i class="${S.model?"ok":""}">2</i>Votre modèle</h2><input type="search" id="fsq" class="fsq" placeholder="${ip?"Tapez votre modèle (ex : 13 Pro, XR)":"Tapez votre modèle (ex : A52, S21)"}" autocomplete="off"><div class="fmods">${L.map(m=>`<button class="fmod${S.model===m?" on":""}" data-model="${esc(m)}">${esc(ip?m:"Galaxy "+m)}</button>`).join("")}<button class="fmod aut${S.model==="__autre"?" on":""}" data-model="__autre">${ip?"Modèle plus ancien (8, 7, SE…)":"Autre modèle Samsung"}</button></div></section>`}
+function fsqBind(el){const q=el.querySelector("#fsq");if(!q)return;const f=()=>{const v=q.value.toLowerCase().replace(/iphone|galaxy|\s/g,"");el.querySelectorAll(".fmod").forEach(b=>{const t=b.textContent.toLowerCase().replace(/iphone|galaxy|\s/g,"");b.hidden=!!v&&!t.includes(v)&&!b.classList.contains("aut")})};q.oninput=f}
 function render(){
- const el=$("#repar");let h=BF_HTML(BF_OFFRE_REPAR)+crumbs();
+ const el=$("#repar");let h=STEP1();
  if(!S.brand){
-  h+=`<button class="trkb" onclick="suiviOpen()">📦 Déjà un rendez-vous ? <b>Suivre ma réparation</b></button><section class="rs"><h2>Quelle est la marque de votre téléphone ?</h2><div class="brands">${BRANDS.map(([k,n,d])=>`<button class="brand" data-brand="${esc(k)}">${logoH(k)}<b>${n}</b><small>${d}</small></button>`).join("")}</div></section>`;
+  h+=`<p class="fsuivi">Déjà un rendez-vous ? <button type="button" onclick="suiviOpen()">Suivre ma réparation →</button></p>`;
  } else if(S.brand==="Autre modèle"){
-  h+=`<section class="rs"><button class="bkb" data-back="1">← Retour</button><h2>Quel est votre téléphone ?</h2><input type="text" id="mod" placeholder="Marque et modèle (ex : Xiaomi Redmi Note 12)" value="${esc(S.model||"")}"><h2>Quelle réparation ?</h2><input type="text" id="rep" placeholder="Ex : écran cassé" value="${esc(S.rep||"")}"></section>`;
+  h+=`<section class="rs fst" id="fs2"><h2 class="fsh"><i>2</i>Votre téléphone</h2><input type="text" id="mod" placeholder="Marque et modèle (ex : Xiaomi Redmi Note 12)" value="${esc(S.model||"")}"><h2 class="fsh"><i>3</i>La réparation</h2><input type="text" id="rep" placeholder="Ex : écran cassé" value="${esc(S.rep||"")}"></section>`;
  } else if(!S.model){
-  const ip=S.brand==="iPhone";
-  const G=ip?GAMMES_IP.filter(g=>MODELES_IPHONE.some(m=>genOf(m)===g)).map(g=>[g,"iPhone "+(g==="X"?"X / XR / XS":g)]):GAMMES_SAM;
-  h+=`<section class="rs"><button class="bkb" data-back="1">← Retour</button><h2>Choisissez la gamme</h2><div class="gams">${G.map(([k,n])=>`<button class="gam${S.gamme===k?" on":""}" data-gamme="${k}">${n}</button>`).join("")}</div>`;
-  if(S.gamme){const L=ip?MODELES_IPHONE.filter(m=>genOf(m)===S.gamme):GRP.map(g=>g[0]).filter(x=>x[0]===S.gamme);
-   const AUT=ip?(S.gamme==="X"?"Modèle plus ancien":""):"Autre modèle Samsung";
-   h+=`<h2 class="mh">Choisissez votre modèle</h2><div class="mods">${L.map(m=>`<button class="mod" data-model="${esc(m)}"><span class="mi">${PHOTO_MODELE[m]?`<img class="pm" loading="lazy" src="${esc(PHOTO_MODELE[m])}" alt="" onerror="this.outerHTML=SILH">`:ip&&IMGM[m]?`<img loading="lazy" src="${esc(IMGM[m])}" alt="" onerror="this.outerHTML=SILH">`:ip&&PHOTO_PETITE[m]?`<img class="pt" loading="lazy" src="${esc(PHOTO_PETITE[m])}" alt="" onerror="this.outerHTML=SILH">`:SILH}</span><b>${esc(ip?m.replace(/^iPhone /,""):"Galaxy "+m)}</b></button>`).join("")}${AUT?`<button class="mod aut" data-model="__autre"><span class="mi"><span class="autq">?</span></span><b>${AUT}</b><small>${ip?"iPhone 8, 7, SE…":"Votre modèle n'est pas dans la liste"}</small></button>`:""}</div>`}
-  h+=`</section>`;
+  h+=STEP2();
  } else {
   if(S.model==="__autre"){
    const ipA=S.brand==="iPhone";
-   h+=`<section class="rs"><button class="bkb" data-back="1">← Retour</button><h2>${ipA?"Quel est votre iPhone ?":"Quel est votre Samsung ?"}</h2><p class="note">Indiquez le modèle exact et la réparation : je vous réponds sur WhatsApp avec le prix.</p><input type="text" id="amod" placeholder="${ipA?"Ex : iPhone 8 Plus":"Ex : Galaxy A80, Galaxy Note 10"}" value="${esc(S.am||"")}"><input type="text" id="arep" placeholder="Réparation (ex : écran cassé, batterie)" value="${esc(S.ar||"")}"><a class="cta" id="alk" target="_blank" rel="noopener">Envoyer ma demande sur WhatsApp</a></section>`;
-   el.innerHTML=h;
+   h+=STEP2()+`<section class="rs fst" id="fs3"><h2 class="fsh"><i>3</i>${ipA?"Votre iPhone":"Votre Samsung"} et la réparation</h2><p class="note">Indiquez le modèle exact et la réparation : je vous réponds sur WhatsApp avec le prix.</p><input type="text" id="amod" placeholder="${ipA?"Ex : iPhone 8 Plus":"Ex : Galaxy A80, Galaxy Note 10"}" value="${esc(S.am||"")}"><input type="text" id="arep" placeholder="Réparation (ex : écran cassé, batterie)" value="${esc(S.ar||"")}"><a class="cta" id="alk" target="_blank" rel="noopener">Envoyer ma demande sur WhatsApp</a></section>`;
+   el.innerHTML=h;fsqBind(el);
+   el.querySelectorAll("[data-brand]").forEach(b=>b.onclick=()=>{S={brand:b.dataset.brand};render();$("#fs2")&&$("#fs2").scrollIntoView({block:"start",behavior:"smooth"})});
+   el.querySelectorAll("[data-model]").forEach(b=>b.onclick=()=>{S={brand:S.brand,model:b.dataset.model};render();$("#fs3")&&$("#fs3").scrollIntoView({block:"start",behavior:"smooth"})});
    const am=$("#amod"),ar=$("#arep"),lk=$("#alk");
    const up=()=>{S.am=am.value;S.ar=ar.value;const ok=S.am.trim()&&S.ar.trim();lk.classList.toggle("off",!ok);lk.href=ok?wa(`Bonjour, je souhaite un devis pour mon ${ipA?"":"Samsung "}${S.am.trim()} : ${S.ar.trim()}.`):"#"};
    am.oninput=ar.oninput=up;up();
@@ -1728,16 +1745,15 @@ function render(){
    return;
   }
   const nm=S.brand==="Samsung"?"Galaxy "+S.model:S.model;
-  h+=`<section class="rs"><button class="bkb" data-back="1">← Retour</button><div class="mhero"><div class="mhi">${modelImg(S.model)}</div><div class="mht"><small>Votre téléphone</small><h3>${esc(nm)}</h3><button class="chg" data-go="1">Changer de modèle</button></div></div>
-  <h2>Quelle réparation ?</h2><div class="reps"><button class="rep dgc${S.rep==="__diag"?" on":""}" data-rep="__diag"><span class="ri">🔍</span><span><b>Je ne connais pas la panne</b><small>Décrivez ce qui se passe : je vous dis ce que c'est</small></span><em>En 30 s</em></button>${repList().map(r=>`<button class="rep${S.rep===r?" on":""}" data-rep="${esc(r)}"><span class="ri">${REP_ICO[r]||"🔧"}</span><b>${esc(r)}</b>${/batterie/i.test(r)?'<small class="gar">🛡️ Garantie 3 mois<i>sauf casse et oxydation</i></small>':/^[ée]cran/i.test(r)?'<small class="gar">🛡️ Garantie 1 an<i>sauf casse et oxydation</i></small>':""}<em>${prixDes(r)}</em></button>`).join("")}</div></section>`;
+  h+=STEP2()+`<section class="rs fst" id="fs3"><h2 class="fsh"><i class="${S.rep?"ok":""}">3</i>La réparation</h2><div class="reps"><button class="rep dgc${S.rep==="__diag"?" on":""}" data-rep="__diag"><span class="ri">🔍</span><span><b>Je ne connais pas la panne</b><small>Décrivez ce qui se passe : je vous dis ce que c'est</small></span><em>En 30 s</em></button>${repList().map(r=>`<button class="rep${S.rep===r?" on":""}" data-rep="${esc(r)}"><span class="ri">${REP_ICO[r]||"🔧"}</span><b>${esc(r)}</b>${/batterie/i.test(r)?'<small class="gar">🛡️ Garantie 3 mois<i>sauf casse et oxydation</i></small>':/^[ée]cran/i.test(r)?'<small class="gar">🛡️ Garantie 1 an<i>sauf casse et oxydation</i></small>':""}<em>${prixDes(r)}</em></button>`).join("")}</div></section>`;
   if(S.done)h+=`<section class="rs" id="devis">${result()}</section>`;
  }
- el.innerHTML=h;
+ el.innerHTML=h;fsqBind(el);
  if(STEP_ANIM){el.querySelectorAll(STEP_ANIM).forEach(x=>x.classList.add("rin"));STEP_ANIM=null}
  const go=(sel,t)=>setTimeout(()=>{const tb=$(".tabs");if(tb)document.documentElement.style.setProperty("--stk",(tb.offsetHeight+22)+"px");const x=el.querySelector(sel);if(x)x.scrollIntoView({behavior:RM.matches?"auto":"smooth",block:"start"})},60);
- el.querySelectorAll("[data-brand]").forEach(b=>b.onclick=()=>{S={brand:b.dataset.brand};STEP_ANIM=".rs";render();go(".crumbs")});
+ el.querySelectorAll("[data-brand]").forEach(b=>b.onclick=()=>{S={brand:b.dataset.brand};STEP_ANIM="#fs2";render();go("#fs2")});
  el.querySelectorAll("[data-gamme]").forEach(b=>b.onclick=()=>{S.gamme=b.dataset.gamme;STEP_ANIM=".mods";render();go(".mh")});
- el.querySelectorAll("[data-model]").forEach(b=>b.onclick=()=>{S={brand:S.brand,gamme:S.gamme,model:b.dataset.model};STEP_ANIM=".rs";render();go(".crumbs")});
+ el.querySelectorAll("[data-model]").forEach(b=>b.onclick=()=>{S={brand:S.brand,model:b.dataset.model};STEP_ANIM="#fs3";render();go("#fs3")});
  el.querySelectorAll("[data-rep]").forEach(b=>b.onclick=()=>{const v=b.dataset.rep;if(S.rep!==v)S.coul=null;S.rep=v;S.done=true;S.qual=S.qual||"oled";if(S.rep2===v)S.rep2=null;S.two=S.two&&S.rep2?S.two:0;STEP_ANIM="#devis";render();go("#devis")});
  el.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{const i=+b.dataset.go;if(i===0)S={};else if(i===1)S={brand:S.brand,gamme:S.gamme};STEP_ANIM=".rs";render();go(".crumbs")});
  const mod=$("#mod"),rep=$("#rep");
@@ -2568,7 +2584,7 @@ function tab(n,scroll){
   if(n===4) accsShow();
   const sec=$(["","#repar","#achat","#vendre","#accs"][n]);
   if(!same&&n===1){sec.classList.remove("fadein");void sec.offsetWidth;sec.classList.add("fadein")}
-  if(scroll||$(".tabs").getBoundingClientRect().top<12) sec.scrollIntoView({block:"start",behavior:RM.matches?"auto":"smooth"});
+  if(scroll) sec.scrollIntoView({block:"start",behavior:RM.matches?"auto":"smooth"});
   setTimeout(fabCheck,400);
 }
 $("#t1").onclick=()=>tab(1); $("#t2").onclick=()=>tab(2); $("#t3").onclick=()=>tab(3); $("#t4").onclick=()=>tab(4);
@@ -2692,7 +2708,8 @@ if(PHOTO_MOI&&$("#moiph")) $("#moiph").innerHTML=`<img src="${esc(PHOTO_MOI)}" a
   if(pq){history.replaceState(null,"",location.pathname);tab(2,true);if(pq==="ok")payOk();else cartOpen();}
   else if(q.get("telephone")){const k=TELEPHONES.findIndex(t=>t.id===q.get("telephone"));tab(2,true);if(k>=0){shop(k);setTimeout(()=>$("#achat").scrollIntoView({block:"start"}),300)}}
   else if(o==="acheter")tab(2,true);else if(o==="vendre")tab(3,true);
-  else if(d){const b={iphone:"iPhone",samsung:"Samsung",autre:"Autre modèle"}[d];if(b){tab(1);S={brand:b};render();setTimeout(()=>{const h=document.querySelectorAll("#repar h2");(h[1]||h[0]).scrollIntoView({block:"start"})},300)}}})();
+  else if(d){const b={iphone:"iPhone",samsung:"Samsung",autre:"Autre modèle"}[d];if(b){tab(1);S={brand:b};render();setTimeout(()=>{const h=document.querySelectorAll("#repar h2");(h[1]||h[0]).scrollIntoView({block:"start"})},300)}}
+  if(!CUR)tab(1);})();
 
 /* Statistiques : visites + clics WhatsApp (GoatCounter) */
 if(STATS&&location.protocol.startsWith("http")){const g=document.createElement("script");g.async=true;g.dataset.goatcounter=`https://${STATS}.goatcounter.com/count`;g.src="https://gc.zgo.at/count.js";document.head.appendChild(g)}

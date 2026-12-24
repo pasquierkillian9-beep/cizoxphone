@@ -748,6 +748,22 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
 #cbox .qty button,#cbox .csgb{background:#0f0f14!important;color:#fff!important;border:1px solid #3a3a46!important}
 #cbox .rem,#cbox .pkr{background:#18181f!important;color:#e5e5ea!important;border-color:#2c2c36!important}
 #cbox em,#cbox .csgb em{color:#ffffff!important}
+
+.ey{display:block;color:var(--acc2);font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.ouv,.etp,.hon,.rav{margin:46px 0}
+.ouv{padding:26px 20px;border-radius:20px;border:1px solid var(--line);background:var(--card);border-top:3px solid var(--acc)}
+.ouv h2{font-size:clamp(28px,6vw,44px);line-height:1.1;margin:4px 0 10px;color:#fff}.ouv h2 b{color:var(--acc2)}
+.ouvp{color:var(--mute);margin:0 0 18px;line-height:1.55}.ouvp b{color:#fff}
+.ouvg{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:18px}
+.ouvc{padding:14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.03)}.ouvc span{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-weight:700;margin-bottom:6px}.ouvc b{font-size:16px;line-height:1.35}
+.ouvc.on{border-color:var(--acc)}.ouvc.on b{color:var(--acc2)}
+.ouvb{display:flex;gap:10px;flex-wrap:wrap}.ouvb .cta,.ouvo,.etpb,.rav .cta{display:inline-block;padding:13px 18px;border-radius:12px;font-weight:800;text-decoration:none;cursor:pointer;font-size:15px}
+.ouvo{border:1.5px solid var(--acc)!important;color:var(--acc2)!important;background:transparent!important}
+.etp h2,.hon h2,.rav h2{font-size:clamp(24px,5vw,34px);line-height:1.15;margin:4px 0 10px}
+.etpg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
+.etpc{padding:20px 18px;border-radius:16px;border:1px solid var(--line);background:var(--card)}.etpc h3{margin:6px 0 8px;font-size:19px}.etpc p{margin:0 0 10px;color:var(--mute);line-height:1.55}
+.etpc i{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;border:2px solid var(--acc);color:var(--acc2);font-weight:800;font-style:normal}
+.ravg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:16px}.ravn{border-left:3px solid var(--acc);padding-left:10px;font-size:14px}
 </style>
 </head>
 <body>
@@ -786,7 +802,18 @@ body *{font-family:inherit!important;font-style:normal!important;-webkit-text-fi
 <section id="vendre" hidden></section>
 <section id="accs" hidden></section>
 <section class="seo">
+<section class="ouv rvl" id="ouv"><small class="ey">Le créneau que les autres ne couvrent pas</small><h2 id="ouvh">Je suis ouvert.</h2><p id="ouvp" class="ouvp">Écran ou batterie remplacé pendant que vous patientez. Pas de dépôt, pas plusieurs jours d'attente.</p>
+<div class="ouvg"><div class="ouvc on"><span>CizoxPhone</span><b id="ouvs">Ouvert 7j/7 · 10h – 22h</b></div><div class="ouvc"><span>Boutiques classiques</span><b>≈ 9h – 19h, fermées le dimanche</b></div><div class="ouvc"><span>Le soir, 19h – 22h</span><b>Je suis encore là</b></div><div class="ouvc"><span>Le dimanche</span><b>Ouvert toute la journée</b></div></div>
+<div class="ouvb"><a class="cta" target="_blank" rel="noopener" href="https://wa.me/33659006184?text=Bonjour%2C%20c%27est%20urgent%2C%20pouvez-vous%20r%C3%A9parer%20mon%20t%C3%A9l%C3%A9phone%20aujourd%27hui%20%3F">C'est urgent : m'écrire sur WhatsApp</a><a class="ouvo" href="tel:+33659006184">Appeler le 06 59 00 61 84</a></div></section>
 <div class="vsl rvl" style="margin:0 0 40px"><small>CizoxPhone en 40 secondes</small><div class="vsl-v"><video id="vslv" playsinline preload="metadata" poster="vsl-cizoxphone.jpg"><source src="vsl-cizoxphone.mp4" type="video/mp4"></video><button class="vsl-play" id="vslp" aria-label="Lancer la vidéo"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></div></div><section class="aa" id="aa"><h2>Avant / Après</h2><p class="note">Quelques réparations faites à l'atelier.</p><div class="aal"><figure class="aav"><video muted loop playsinline preload="none" poster="aa-ecran-17pro.jpg" data-src="aa-ecran-17pro.mp4"></video><figcaption>iPhone 17 Pro · Écran</figcaption></figure><figure class="aav"><video muted loop playsinline preload="none" poster="aa-dos-16pro.jpg" data-src="aa-dos-16pro.mp4"></video><figcaption>iPhone 16 Pro · Vitre arrière</figcaption></figure><figure class="aav"><video muted loop playsinline preload="none" poster="aa-chassis-13.jpg" data-src="aa-chassis-13.mp4"></video><figcaption>iPhone 13 · Châssis complet</figcaption></figure><figure class="aav"><video muted loop playsinline preload="none" poster="aa-chassis-14pro.jpg" data-src="aa-chassis-14pro.mp4"></video><figcaption>iPhone 14 Pro · Châssis + batterie</figcaption></figure></div><a class="aamore" href="https://www.tiktok.com/@cizoxphone" target="_blank" rel="noopener">Voir plus de réparations sur TikTok →</a></section>
+<section class="etp rvl"><small class="ey">Comment ça se passe</small><h2>Trois étapes, c'est tout.</h2>
+<div class="etpg"><div class="etpc"><i>1</i><h3>Vous choisissez</h3><p>Votre téléphone et votre réparation sur le site : le prix s'affiche tout de suite. Vous réservez votre créneau en ligne, ou vous m'écrivez sur WhatsApp.</p></div><div class="etpc"><i>2</i><h3>Vous passez, je répare</h3><p>Écran ou batterie : environ 20 minutes. Vous patientez sur place, vous ne laissez pas votre téléphone plusieurs jours.</p></div><div class="etpc"><i>3</i><h3>On vérifie ensemble</h3><p>On teste tout devant vous avant que vous payiez. Et la réparation est garantie : en cas de souci, je reprends.</p></div></div>
+<button type="button" class="cta etpb" onclick="tab(1,true)">Voir le prix de ma réparation →</button></section>
+<section class="hon rvl"><small class="ey">Ce que je vous dis franchement</small><h2>Parfois, réparer ne vaut pas le coup.</h2><p class="note">Et dans ce cas, je vous le dis avant que vous payiez, pas après.</p>
+<div class="etpg"><div class="etpc"><h3>✅ Quand ça vaut le coup</h3><p>Un écran cassé sur un iPhone qui fonctionne par ailleurs, une batterie qui ne tient plus la journée, un connecteur encrassé : vous récupérez un téléphone comme neuf pour une fraction du prix d'un neuf.</p></div><div class="etpc"><h3>🤔 Quand ça se discute</h3><p>Un téléphone ancien avec plusieurs pannes en même temps, ou une pièce qui coûte presque la valeur de l'appareil. On regarde ensemble et je vous donne mon avis honnête.</p></div><div class="etpc"><h3>❌ Quand je vous dis non</h3><p>Carte mère touchée, téléphone très abîmé, réparation plus chère que le téléphone : je préfère vous le dire plutôt que faire une réparation qui ne tiendra pas.</p></div></div></section>
+<section class="rav rvl"><small class="ey">Rachat & vente</small><h2>Il ne vaut plus le coup ? Je vous le rachète.</h2><p class="note">Quand la réparation n'a pas de sens, vous n'êtes pas coincé : je rachète votre ancien iPhone, et je vends des iPhone reconditionnés et garantis.</p>
+<div class="ravg"><div class="etpc"><h3>Je rachète votre iPhone</h3><p>Même cassé ou avec la batterie usée. Estimation gratuite et sans engagement, en ligne en quelques clics.</p><p class="ravn">⚠️ Le compte iCloud doit être déconnecté et « Localiser » désactivé, sinon le téléphone ne peut pas être repris.</p><button type="button" class="cta" onclick="tab(3,true)">Estimer mon iPhone</button></div><div class="etpc"><h3>Je vends des iPhone reconditionnés</h3><p>Testés et vérifiés avant la vente : écran, batterie, caméras, charge, réseau. Garantie CizoxPhone incluse.</p><p class="ravn">Et si vous voulez, on combine : je reprends votre ancien iPhone et vous ne payez que la différence.</p><button type="button" class="ouvo" onclick="tab(2,true)">Voir les téléphones</button></div></div></section>
+
 
 
 <div class="intro rvl" style="margin-top:40px">
@@ -2656,6 +2683,17 @@ document.addEventListener("click",e=>{
  if(!("IntersectionObserver" in window)){vs.forEach(v=>{v.src=v.dataset.src;v.play().catch(()=>{})});return}
  const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
  vs.forEach(v=>io.observe(v))})();
+
+/* Bloc « Je suis ouvert » : heure en direct */
+(function(){const h=document.getElementById("ouvh");if(!h)return;const m=s=>{const[a,b]=s.split(":");return +a*60+ +b};
+ const up=()=>{const d=new Date(),n=d.getHours()*60+d.getMinutes(),o=m(HORAIRES.ouverture),f=m(HORAIRES.fermeture),hh=d.getHours()+"h"+String(d.getMinutes()).padStart(2,"0"),ok=HORAIRES.jours.includes(d.getDay())&&n>=o&&n<f;
+  const p=document.getElementById("ouvp"),st=document.getElementById("ouvs");
+  if(ok){const r=f-n,fin=new Date(d.getTime()+35*60000);h.innerHTML=`Il est ${hh}. <b>Je suis ouvert.</b>`;
+   p.innerHTML=`Si vous partez maintenant, votre écran ou votre batterie peut être remplacé vers <b>${fin.getHours()}h${String(fin.getMinutes()).padStart(2,"0")}</b>. Pas de dépôt, pas plusieurs jours d'attente.`;
+   st.textContent=`Ouvert · encore ${Math.floor(r/60)} h ${String(r%60).padStart(2,"0")} min`}
+  else{h.innerHTML=`Il est ${hh}. <b>Je rouvre à ${HORAIRES.ouverture.replace(":00","h").replace(":","h")}.</b>`;
+   p.innerHTML=`Écrivez-moi dès maintenant sur WhatsApp : je vous réponds à l'ouverture et je vous réserve le premier créneau.`;st.textContent="Ouvert 7j/7 · 10h – 22h"}};
+ up();setInterval(up,30000)})();
 </script>
 </body>
 </html>
